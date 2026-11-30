@@ -39,6 +39,8 @@
 
 확인한 뒤 영수증 창/탭을 닫고 원래 주문 상세로 돌아갑니다. 주소를 복사해 다른 사람에게 전달하거나, 주소의 주문·결제 식별자를 바꿔 다른 문서를 열지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-payment-history-summary.png" alt="0원 예시 주문은 결제 없음으로 표시되며 영수증 버튼 없이 거래명세서 버튼만 보이는 결제 요약 확대 화면"><figcaption></figcaption></figure>
+
 ## 3. 거래명세서의 기본 정보 확인하기 <a href="#step-3" id="step-3"></a>
 
 1. 원래 주문 상세에서 **거래명세서**를 누릅니다. 같은 화면 안에서 거래명세서 보기로 전환됩니다.

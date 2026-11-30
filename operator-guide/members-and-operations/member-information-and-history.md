@@ -81,6 +81,8 @@
 
 학부모의 자녀 이름 표시는 자녀 계정 연결·보호자 인증·수강권 공유 완료를 뜻하지 않습니다. 학부모 가입을 허용하지 않는 화면에는 같은 유형 탭·가입 유형 항목이 없을 수 있으며 이를 회원 정보 누락으로 보지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/member-type-and-basic-information.png" alt="학부모 가입을 허용하지 않은 사이트의 회원 상세 기본 정보와 수강내역·결제 내역·회원 메모 탭. 이름·이메일·전화번호는 가림"><figcaption></figcaption></figure>
+
 ## 4. 수강 내역 확인하기 <a href="#step-4" id="step-4"></a>
 
 상세의 **수강 내역** 탭에서 강좌명과 아래 정보를 함께 봅니다.
