@@ -98,6 +98,10 @@
 
 **발급 결과**에서 성공·실패 대상과 사유를 확인합니다. 이미 받은 회원인지, 다른 사이트 회원인지, 쿠폰이 중지·만료됐는지 먼저 확인하세요. 추가 발급은 사용한 쿠폰을 복구하거나 같은 회원에게 무조건 한 장 더 지급하는 기능이 아닙니다.
 
+<figure><img src="../.gitbook/assets/screenshots/coupon-additional-issue-recipient-confirmation.png" alt="수동 쿠폰의 추가 발급 전 확인 화면에서 선택한 회원 1명과 발급 버튼을 확인하는 예시. 검색어·이름·이메일·계정 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/coupon-additional-issue-result.png" alt="촬영용 수동 쿠폰을 가상 학생 한 명에게 추가 발급한 결과: 발급 성공 1명·실패 0명. 회원명과 계정 정보는 가림"><figcaption></figcaption></figure>
+
 ## 5. 발급 내역과 사용 상태 확인하기 <a href="#step-5" id="step-5"></a>
 
 쿠폰 상세의 **발급 내역**에서 회원명·이메일을 검색하고 상태를 필터링합니다. 발급일·만료일·사용일을 함께 확인합니다.

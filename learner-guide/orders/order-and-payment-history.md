@@ -109,6 +109,8 @@
 
 상단 뒤로 이동은 결제 목록으로 돌아가는 동작입니다. **취소 / 전체 취소**는 상품 이용·환불 처리를 시작할 수 있는 별도 동작이므로 목록 복귀나 조회용 버튼으로 누르지 않습니다. 표시된 버튼만으로 취소 자격·최종 환불액을 판단하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-payment-history-next-actions.png" alt="기존 0원 PDF 예시 주문의 자료 이용 가능 안내와 취소 신청·거래명세서 버튼 위치. 계정·주문번호·결제 시각은 가림"><figcaption></figcaption></figure>
+
 ## 내역이 보이지 않거나 내용이 다를 때 <a href="#section-8" id="section-8"></a>
 
 | 상황 | 확인할 것·다음 행동 |

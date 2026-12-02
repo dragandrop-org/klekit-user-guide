@@ -74,6 +74,10 @@
 
 손상된 이미지·지원하지 않는 내용은 확장자가 맞아도 거절될 수 있습니다. 사용자 지정 아이콘을 불러오지 못하면 기본 카카오 아이콘으로 표시될 수 있으며, 기본 아이콘이 보이는 것을 새 이미지 반영 성공으로 판단하지 않습니다. 별도 아이콘 제거 버튼을 가정하거나 아이콘만 바꾸기 위해 연결 전체를 해제하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/kakao-inquiry-icon-crop-and-result.png" alt="자체 제작 예시 이미지를 원형 영역에 맞춰 위치를 조정하는 이미지 편집 화면과 확대·취소·적용 버튼. 상담 설정 저장 전 화면이며 계정 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/kakao-inquiry-icon-unsaved-preview.png" alt="이미지 편집 적용 후 상담 설정 폼에 표시된 아이콘 미리보기와 형식·2MB 안내. 연결·설정 저장·사이트 반영 전 상태이며 계정 정보는 가림"><figcaption></figcaption></figure>
+
 ## 4. 저장 후 같은 설정 다시 확인하기 <a href="#step-4" id="step-4"></a>
 
 1. 앞 절에서 저장한 뒤 **고객 상담 채널 설정이 저장되었습니다.** 안내를 확인하고 같은 설정 화면을 다시 엽니다.

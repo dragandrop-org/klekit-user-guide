@@ -90,6 +90,12 @@ YouTube·Vimeo에 올린 영상을 수업에 연결합니다. 파일을 클킷�
 
 **시청 완료를 전체 구간 학습의 증명으로 사용하지 마세요.** 진도 기반 운영이 필요하면 직접 업로드 방식과 실제 지원 범위를 확인합니다. 외부 영상 교체 후의 시청 상태도 다시 조회해 확인합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/external-video-student-player.png" alt="가상 학생에게 지급한 예시 강좌의 YouTube 외부 영상과 커리큘럼을 확인하는 PC 강의실. 일부 재생 후에도 강좌 진도는 0%로 표시되며 전체 시청 완료를 뜻하지 않음"><figcaption>예시 영상: <a href="https://www.youtube.com/watch?v=YE7VzlLtp-4">Big Buck Bunny</a> (c) copyright 2008, Blender Foundation / www.bigbuckbunny.org, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. <a href="https://peach.blender.org/about/">사용 조건</a>.</figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/external-video-student-player-mobile.png" alt="모바일 크기 브라우저에서 같은 외부 영상과 강의 목록·진도 0%를 확인하는 가상 학생 강의실" width="390"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/external-video-student-learning-status.png" alt="외부 영상 예시를 재생한 뒤 강좌 현황을 새로고침해 확인한 완료한 강의 1/1과 진도 100% 표시. 모든 구간 학습이나 정확한 완료 판정 기준을 증명하지 않으며 계정 이미지는 가림"><figcaption></figcaption></figure>
+
 ## 완료 후 확인 <a href="#completion-checklist" id="completion-checklist"></a>
 
 - [ ] 서비스 선택과 공유 URL이 일치하며 길이가 확인됩니다.

@@ -70,6 +70,8 @@
 
 `상품 구성 (N개)`는 구성 항목 수입니다. 교재 N권·강의 N개·자료 파일 N개와 같은 숫자로 해석하지 않습니다. 교재의 저자·출판사·ISBN·페이지는 표시되는 경우에만 참고하고, 여러 교재의 정보가 각각 모두 표시된다고 가정하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-package-components.png" alt="무료 예시 패키지의 콘텐츠 구성에서 강좌 1개·강의 1강과 PDF 자료를 확인하는 PC 화면. 교재 배송은 포함하지 않으며 구매·지급 전의 비회원 상세"><figcaption></figcaption></figure>
+
 ## 3. 포함 교재와 별도 옵션 확인하기 <a href="#step-3" id="step-3"></a>
 
 | 보이는 정보 | 확인 방법 |
@@ -82,6 +84,10 @@
 옵션 선택 화면이 표시되는 경우 **교재 이름·체크 상태·추가 가격**을 확인합니다. 선택이 미리 되어 있어도 무료 포함을 뜻하지 않습니다. 상세와 목록, 로그인 여부·기기별로 옵션 표시나 담기는 구성이 다를 수 있으므로 **항상 같은 교재가 자동 포함된다고 가정하지 않습니다**.
 
 상품 선택·쿠폰은 [장바구니와 쿠폰 이용하기](cart-and-coupons.md), 결제는 [결제하고 무료 상품 신청하기](payment-and-free-order.md)를 참고합니다. 장바구니에 옵션 상세나 변경 버튼이 없어서 필요한 교재가 담겼는지 알 수 없다면 학원에 문의합니다. 확인을 위해 구매 버튼을 시험하거나 필요 없는 교재까지 담지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-product-included-and-optional-textbook.png" alt="구매 전 무료 예시 패키지의 콘텐츠 구성에 강좌·교재·PDF가 각각 표시된 PC 화면. 별도 옵션 선택이나 배송 완료 화면은 아님"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-product-included-textbook-mobile.png" alt="모바일 크기 브라우저에서 무료 예시 패키지의 강좌·교재·PDF 포함 목록을 확인하는 비회원 화면" width="375"><figcaption></figcaption></figure>
 
 ## 4. 가격과 추가 비용 확인하기 <a href="#step-4" id="step-4"></a>
 
@@ -116,6 +122,8 @@
 
 상품의 총 **강의 시간**은 영상 분량이며 이용 가능한 기간이 아닙니다. 이용 기간이 0일로 표시되거나 보이지 않아도 평생 이용할 수 있다는 뜻은 아닙니다. 불명확하면 구매 전 학원에 확인합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-product-access-period.png" alt="모바일 크기 브라우저의 예시 상품 상세에 전체 강의 시간 12초와 수강기한 30일이 각각 표시된 화면. 구매 후 실제 이용 시작·종료일을 뜻하지 않음" width="390"><figcaption></figcaption></figure>
+
 ## 6. 목차와 미리보기 확인하기 <a href="#step-6" id="step-6"></a>
 
 1. 강좌의 **강의목차**에서 단원 제목과 강의 개수를 확인합니다. 단원 제목을 누르거나 **모두 펼치기 / 모두 접기**로 목록을 읽습니다.
@@ -126,6 +134,12 @@
 패키지 구성에서 **미리보기** 표식만 보이고 실행 버튼이 없을 수 있습니다. 표식만으로 모든 강의를 눌러 재생할 수 있다고 판단하지 않습니다. **강좌 보기**는 개별 강좌 소개로 이동하는 것이며 포함 강좌의 수강권 지급 완료 버튼이 아닙니다.
 
 미리보기는 구매·전체 수강권·자료 지급이 아닙니다. 영상 창을 열면 재생이 시작되거나 외부 영상 제공자에 연결될 수 있습니다. 시청 URL은 복사하거나 공유하지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-product-curriculum-preview.png" alt="비회원이 구매 전 무료 예시 강좌의 강의 목차에서 섹션·수업과 미리보기 버튼을 확인하는 PC 화면"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-product-preview-dialog.png" alt="구매 없이 열린 미리보기 영상 1개와 수업 목록·닫기 버튼. Big Buck Bunny / Blender Foundation, CC BY 3.0 예시 영상은 재생 전 상태"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-product-preview-dialog-mobile.png" alt="모바일 크기 브라우저에서 구매 없이 열린 미리보기 영상과 수업 목록. Big Buck Bunny / Blender Foundation, CC BY 3.0 예시 영상의 재생 전 상태" width="390"><figcaption></figcaption></figure>
 
 ## 7. 구매 전 마지막 확인 <a href="#step-7" id="step-7"></a>
 
