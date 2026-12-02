@@ -77,6 +77,8 @@
 
 클킷의 입고 기록 시각을 학생이 원 교재를 받은 시각으로 사용하지 않습니다. 외부 회수 지연·분실·수량 불일치를 입고 성공으로 감추지 않고 담당자에게 전달합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/textbook-return-collection-and-receipt.png" alt="반품 예시의 회수 승인·검수 입고 시각과 검수 중 처리 이력. 처리자 정보는 가림"><figcaption></figcaption></figure>
+
 ## 4. 실물 검수와 필수값 확정하기 <a href="#step-4" id="step-4"></a>
 
 실물 검수 결과를 아래 항목에 기록합니다.
@@ -103,6 +105,8 @@
 불합격이면 거절 가능한 상태인지 확인한 뒤 [사유와 함께 거절하기](request-review-approve-and-reject.md)를 따릅니다. 별도 검수 불합격 저장 기능은 아직 확인되지 않았습니다. 거절 기록과 해당 신청의 제한 해제 적용도 따로 확인합니다.
 
 정보가 부족한 경우와 불합격을 구분합니다. 값이 필수라는 이유로 날짜·귀책·비용·재입고 수량을 추정하지 않습니다. 강좌·자료 전용 귀책 인정이나 이용 기록 이의 심사를 교재 검수에 대신 사용하지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/textbook-return-inspection-fields.png" alt="반품 검수 창의 수령일·귀책 유형·반품비·재입고 수량·사유 입력 항목"><figcaption></figcaption></figure>
 
 ## 5. 비용과 최신 환불액 확인하기 <a href="#step-5" id="step-5"></a>
 
@@ -139,6 +143,8 @@
 원 배송의 발송/수령 이력은 보존하며 반품한 교재의 처리 수량과 남은 수량을 확인합니다. 반품을 이유로 발송된 원 배송을 미출고 취소 상태로 되돌리거나 남은 교재·다른 구성품을 한꺼번에 취소하지 않습니다.
 
 원 구매의 재고 차감 기록이 누락·불일치하면 처리가 제한될 수 있습니다. 원 구매의 재고 차감 수량이 0으로 기록된 경우에는 검수 수량만 보고 재고 증가를 기대하지 말고 원 근거와 실제 결과를 확인합니다. 결과가 불명확하면 같은 신청·확정액·검수 수량·배송/재고 이력을 담당자에게 전달하고 임의 보정·새 취소를 하지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/textbook-return-completion-and-restock.png" alt="반품 완료 예시의 검수 값·확정 반품비·재입고 수량과 처리 이력. 처리자 정보는 가림"><figcaption></figcaption></figure>
 
 ## 완료 후 확인 <a href="#completion-checklist" id="completion-checklist"></a>
 

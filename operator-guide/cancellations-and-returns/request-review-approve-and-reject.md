@@ -74,6 +74,8 @@
 
 신청 접수와 이용 제한 적용은 별개일 수 있습니다. 거절 상태가 됐어도 해제 반영은 대기일 수 있으며, 신청 하나가 다른 주문·수강권까지 취소하거나 복원하는 것은 아닙니다.
 
+<figure><img src="../.gitbook/assets/screenshots/cancellation-request-detail-and-history.png" alt="기존 취소 신청의 주문 항목·처리 이력·승인 버튼 위치. 계정과 처리자 정보는 가림"><figcaption></figcaption></figure>
+
 ## 3. 심사·반품·교환 중 필요한 업무 구분하기 <a href="#step-3" id="step-3"></a>
 
 | 신청 상황 | 이어서 할 업무 | 완료로 오해하지 않을 것 |
@@ -105,6 +107,8 @@
 
 승인 금액은 현재 상품가·단가·주문 총액으로 대신 계산하지 않습니다. 이용 기록·배송·다른 취소가 먼저 반영되면 금액이나 처리 가능 여부가 달라질 수 있습니다. 오래된 결과를 자동 적용하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/component-cancellation-preview-and-changes.png" alt="취소 신청 상세의 예상 금액·차감액과 취소 가능 여부 표시. 구매자 정보는 가림"><figcaption></figcaption></figure>
+
 ## 5. 거절 사유를 남기고 적용 결과 확인하기 <a href="#step-5" id="step-5"></a>
 
 거절은 환불 실행이 아니라 해당 신청을 받아들이지 않는 처리입니다. 거절 상태와 기존 이용 제한 해제 완료를 구분합니다.
@@ -134,6 +138,10 @@
 결과가 불명확하면 **같은 신청의 식별정보·주문번호·최신 상태·처리 시각·확인되지 않은 결과**를 담당자에게 전달합니다. 새 신청·재승인·중복 PG 취소로 해결하려 하지 않습니다. 담당자 승인 없이 재처리하거나 처리 데이터를 직접 고치지 않습니다.
 
 학생에게는 확인된 대상·사유·금액·처리 단계와 아직 확인이 필요한 사항만 안내합니다. 확인되지 않은 카드/계좌 반영 기한을 약속하지 않습니다. 구매자가 본인 화면에서 확인해 알려 준 신청 상태가 있다면 운영자의 최신 상세와 대조합니다. 구매자 화면의 상태를 확인하지 못했다면 미확인으로 남깁니다.
+
+<figure><img src="../.gitbook/assets/screenshots/cancellation-rejection-and-result-states.png" alt="예시 신청 목록의 신청됨·검토 중·요청 거절·취소 완료 상태. 회원 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/cancellation-rejection-history.png" alt="거절된 예시 신청의 처리 이력과 요청 거절 상태. 처리자 정보는 가림"><figcaption></figcaption></figure>
 
 ## 완료 후 확인 <a href="#completion-checklist" id="completion-checklist"></a>
 

@@ -53,6 +53,8 @@
 
 집계 기간은 거래를 모으는 기준이며 해당 월에 발생한 주문만 포함한다는 뜻은 아닙니다. 과거 미정산 거래가 포함될 수 있으므로 주문 발생월만으로 문서 금액을 제외하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/settlement-statement-identity-and-period.png" alt="기존 확정 정산명세서의 정산월·문서 형식·금융 버전·금액과 상호. 계정과 정산번호는 가림"><figcaption></figcaption></figure>
+
 ## 3. 확정 금액과 포함 근거 대조하기 <a href="#step-3" id="step-3"></a>
 
 같은 회차의 확정 내역과 문서의 금액을 비교합니다. 예상값·실제 입금액·거래 일부를 비교 대상으로 섞지 않습니다.
@@ -73,6 +75,8 @@
 금액·세금 근거가 다르거나 누락됐으면 대상 회차의 확인을 요청합니다. 총액에서 세금을 임의 추정하거나 부가세를 한 번 더 차감하지 않습니다. 확정 이후 완료된 취소는 후속 회차에 반영될 수 있으므로 과거 PDF를 수정해 금액을 맞추지 않습니다.
 
 지급 계좌·지급 진행 상태·실제 완료일은 [정산 상세](settlement-amount-and-payout-status.md)에서 확인할 수 있는 범위를 살펴보고, 확인할 수 없는 항목은 담당자에게 문의합니다. 문서에 계좌나 입금 완료 표시가 없다는 이유로 발급 실패로 판단하지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/settlement-statement-financial-and-lines.png" alt="확정 명세서의 수수료 공급가액·VAT와 포함 거래별 결제·취소·순매출. 계정·주문번호·검증값은 가림"><figcaption></figcaption></figure>
 
 ## 4. PDF 파일 확인하기 <a href="#step-4" id="step-4"></a>
 

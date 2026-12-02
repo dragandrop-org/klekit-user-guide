@@ -45,6 +45,8 @@
 
 <figure><img src="../.gitbook/assets/screenshots/shipment-list-and-order-date.png" alt="배송 목록의 상태·검색·필터와 조건에 맞는 배송이 없다는 안내. 배송 조회 오류와는 다른 상태"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/gifs/troubleshooting-existing-shipment-review.gif" alt="기존 배송 목록에서 검색해 상세의 배송 준비 상태와 교재 수량을 조회하는 순서"><figcaption></figcaption></figure>
+
 ## 2. 출고 제한과 유효 수량 확인하기 <a href="#step-2" id="step-2"></a>
 
 목록/상세를 읽을 수 있는 권한과 송장·상태·주소를 변경할 권한은 다릅니다. 결제 상세 접근도 별도이므로 배송 화면에서 주문/환불을 충분히 확인할 수 없다면 담당 권한이 있는 운영자에게 전달합니다.
@@ -60,6 +62,8 @@
 상품/교재명·대표 이미지·화면 행 수만으로 출고 수량을 확정하지 않습니다. **현재 유효한 교재 구성과 배송 건의 수량**을 기준으로 확인하고 주문·취소·표시가 서로 다르면 출고 전에 문의합니다. 취소 표시가 있는 품목의 숫자를 그대로 출고 지시로 사용하지 않습니다.
 
 결제 완료·출고 가능 안내·권한·실제 인계 확인은 각각 필요합니다. 재고 조회나 CSV 생성도 발송 완료의 증거가 아닙니다. 설정 보완이나 실제 출고는 원인을 확인한 담당자가 해당 업무 가이드에 따라 별도로 진행합니다. 진행 중인 신청·환불 때문에 출고가 제한됐다면 [취소·반품·교환 점검](cancellation-return-and-exchange.md)을 참고해 담당자에게 전달하고, 배송 상태를 바꿔 제한을 우회하지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/shipment-items-and-recipient.png" alt="배송 준비 상태의 주문 교재와 배송 수량 1개를 조회하는 예시"><figcaption></figcaption></figure>
 
 ## 3. 송장 저장과 발송 결과 따로 확인하기 <a href="#step-3" id="step-3"></a>
 
@@ -91,6 +95,8 @@
 
 학생에게는 수강생 가이드의 [교재 배송과 배송지 확인하기](https://klekit.gitbook.io/learner-guide/orders/textbook-shipping-and-address)를 안내합니다. 반품·교환은 [교재 반품](../cancellations-and-returns/textbook-return.md)·[교재 교환](../cancellations-and-returns/textbook-exchange.md)의 별도 기준을 따릅니다. 원 배송의 송장 정정과 교환 재배송은 같은 업무가 아닙니다. 자동 회수·자동 교환 재배송을 약속하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/shipment-carrier-and-tracking.png" alt="기존 배송의 택배사·송장 입력 영역과 배송 조회 위치"><figcaption></figcaption></figure>
+
 ## 5. 배송지 변경이 안 될 때 <a href="#step-5" id="step-5"></a>
 
 **주소록·구매 당시 원 주문 주소·해당 배송 건의 현재 주소**를 먼저 구분합니다. 주소록 수정이나 배송 설정 변경으로 기존 배송의 주소가 자동 변경되는 것은 아닙니다. 같은 주문에 관련 배송이 여러 개라면 변경하려는 건도 특정합니다.
@@ -111,6 +117,8 @@
 클킷 배송지 변경은 출력한 송장·택배사 접수/전달 정보를 자동 수정하지 않습니다. 원 주문의 주소가 그대로 남아 있어도 배송지 변경이나 실제 배송이 실패했다고 단정하지 않습니다. **실제 출고에 사용할 배송 상세**와 외부 전달 결과를 따로 확인합니다. 발송 후 요청은 상태 보정·재주문으로 우회하지 않습니다. 출고 담당자와 상의하고 확인된 택배사 대응 절차를 따릅니다.
 
 배송지 정정 기준은 [배송지 변경 기준](../orders-and-shipping/change-shipping-address.md)을 참고합니다. 실제 저장 결과와 역할별 허용 범위는 아직 확인이 필요합니다. 입력·저장 방법이 확인되지 않았다면 임의로 진행하지 말고 담당자에게 확인합니다.
+
+<figure><img src="../.gitbook/assets/screenshots/shipment-address-restrictions-and-history.png" alt="이미 발송된 배송에서 최초 발송 이후 배송지 변경이 제한된다는 안내"><figcaption></figcaption></figure>
 
 ## 6. 충돌·설정·CSV 문제 구분하기 <a href="#step-6" id="step-6"></a>
 

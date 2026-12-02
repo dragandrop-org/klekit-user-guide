@@ -112,6 +112,8 @@
 
 배송비가 0원이어도 교재의 배송 대상 확인은 필요합니다. 배송이 아직 생성되지 않았다는 이유만으로 같은 주문을 다시 만들거나 배송을 수동 중복 생성하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/shipment-items-and-recipient.png" alt="주문에 연결된 교재의 배송 준비 상태와 배송 수량. 수령 정보·계정·주문번호는 가림"><figcaption></figcaption></figure>
+
 ## 5. 일부만 확인되거나 결과가 불명확할 때 <a href="#step-5" id="step-5"></a>
 
 혼합 주문은 취소된 항목을 제외하고 **현재 유효한 구성품마다** 확인합니다.

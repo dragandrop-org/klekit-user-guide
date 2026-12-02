@@ -46,6 +46,8 @@
 
 <figure><img src="../.gitbook/assets/screenshots/cancellation-request-list-and-filters.png" alt="취소·반품·교환 신청이 없는 목록과 검색·필터 진입 위치. 환불 완료나 조회 오류를 뜻하지 않음"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/gifs/troubleshooting-existing-cancellation-review.gif" alt="기존 취소 신청을 검색해 상세와 처리 이력을 조회하는 순서"><figcaption></figcaption></figure>
+
 ## 2. 대상·수량과 제한 사유 확인하기 <a href="#step-2" id="step-2"></a>
 
 | 제한·차이가 있는 항목 | 점검할 것 | 피할 대응 |
@@ -60,6 +62,8 @@
 일반 기간 초과·근거 부족·조회 실패·현재 권리 제한을 하나의 ‘환불 불가’로 묶지 않습니다. 귀책/이의 심사와 일반 취소는 [구성품별 취소·환불 기준](../cancellations-and-returns/component-cancellation-and-refund.md)을 따릅니다.
 
 문제 확인이나 문의 자료 준비를 위해 영상을 재생하거나 자료를 다시 발급받지 않습니다. 그런 행동도 이번 구매의 이용 근거에 영향을 줄 수 있습니다. 진행 신청 때문에 이용이 제한된 경우에는 원 신청 상태와 적용 결과부터 확인합니다.
+
+<figure><img src="../.gitbook/assets/screenshots/textbook-exchange-request-and-original-shipment.png" alt="기존 교재 교환 신청의 대상·수량·원 배송 정보를 확인하는 예시"><figcaption></figcaption></figure>
 
 ## 3. 금액 미확정·심사 저장·승인 결과 구분하기 <a href="#step-3" id="step-3"></a>
 
@@ -77,6 +81,8 @@
 **취소 승인**에서 최신 금액 확인창을 여는 단계와 확인창 안에서 실제로 승인하는 단계는 다릅니다. 금액 확인을 목적으로 최종 승인 버튼을 누르지 않습니다. 반품은 검수 합격 이후 최신 조건·금액 확인과 별도 승인이 필요합니다.
 
 금액 표의 구성품 결제액·전체 결제액·예상액·확정액·검수 반품비/실제 차감을 구분합니다. 요약 문구나 반품비 입력값만으로 최종 환불액을 다시 계산하지 말고 **시스템에서 확인한 최신 처리 가능 여부·금액과 구매 당시 금액 근거**를 대조합니다. 서로 다르거나 근거를 확인할 수 없으면 승인을 멈추고 문의합니다.
+
+<figure><img src="../.gitbook/assets/screenshots/component-cancellation-preview-and-changes.png" alt="기존 취소 신청의 상품 결제액·차감액·취소 예상금액과 취소 가능 여부 영역"><figcaption></figcaption></figure>
 
 ## 4. 반품 회수·입고·검수에서 막혔을 때 <a href="#step-4" id="step-4"></a>
 
@@ -96,6 +102,8 @@
 **신청 수량과 재입고 가능 수량도 다릅니다.** 재입고 0이나 일부 수량은 정상적인 검수 결과일 수 있습니다. 입력의 초기값을 실물 검수 결과로 받아들이지 않고, 판매 가능한 수량과 원 구매의 재고 근거를 확인합니다. 최초 배송비·안내 반품비·검수 확정 비용·실제 차감액도 나눠 확인합니다.
 
 불합격과 정보 부족은 구분합니다. 검수 결과가 불합격이면 신청이 거절 가능한 상태일 때 사유를 남기고 거절 절차를 진행합니다. 정보가 부족하면 먼저 확인을 요청합니다. 자세한 기준은 [교재 반품 처리](../cancellations-and-returns/textbook-return.md)를 따릅니다.
+
+<figure><img src="../.gitbook/assets/screenshots/textbook-return-completion-and-restock.png" alt="기존 반품 신청의 검수 결과·재입고 수량과 처리 이력"><figcaption></figcaption></figure>
 
 ## 5. 교환의 다음 단계·재배송·수령 확인하기 <a href="#step-5" id="step-5"></a>
 
@@ -118,6 +126,8 @@
 
 교환 완료는 환불 완료가 아닙니다. 화면의 ‘결제 변경 없음’이나 취소 예상액 0을 0원 환불 거래로 해석하지 않습니다. 원 결제·원 배송·서비스 재고를 자동 취소/조정하는 업무로 안내하지 않으며 비용도 자동 청구·환불 공제로 보지 않습니다. 상세 기준은 [교재 교환 처리](../cancellations-and-returns/textbook-exchange.md)를 따릅니다.
 
+<figure><img src="../.gitbook/assets/screenshots/textbook-exchange-collection-and-inspection.png" alt="기존 교환 신청의 회수·검수 단계와 재배송 택배사·송장 입력 위치"><figcaption></figcaption></figure>
+
 ## 6. 처리 중·거절 후 제한·변경 충돌 확인하기 <a href="#step-6" id="step-6"></a>
 
 처리 상태를 다시 읽는 것과 승인·환불·단계 저장을 다시 실행하는 것은 다릅니다. **상태 재조회/처리 상태 확인** 안내가 있으면 같은 신청의 결과를 확인하고, 조회 실패를 최신 상태 반영으로 판단하지 않습니다.
@@ -135,6 +145,8 @@
 처리 중에는 내부 적용이나 금융/배송 후속 확인이 남아 있을 수 있습니다. 화면 갱신 주기는 해결 기한이 아니며 임의 시간 뒤 완료·자동 복구·입금을 약속하지 않습니다. 원인을 모르면 ‘지연’으로 확정하지 말고 마지막으로 확인한 단계부터 전달합니다.
 
 거절 후 해제는 **해당 신청의 제한**을 대상으로 확인합니다. 다른 주문의 권리까지 복원되거나, 기간 만료·다른 진행 신청·별도 보류에 따른 제한까지 해제된다고 안내하지 않습니다. 금융이 확정된 반품도 검수 재입고·원 구매의 재고 차감 기록에 따른 후속 결과와 실제 카드/계좌 반영은 나눠 확인합니다.
+
+<figure><img src="../.gitbook/assets/screenshots/cancellation-rejection-history.png" alt="이미 거절된 신청의 사유와 처리 이력"><figcaption></figcaption></figure>
 
 ## 7. 기다릴 조건과 문의할 조건 정리하기 <a href="#step-7" id="step-7"></a>
 

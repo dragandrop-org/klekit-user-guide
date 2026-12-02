@@ -70,6 +70,8 @@
 
 신청 가능 표시는 심사 접수 가능을 뜻할 수도 있습니다. 이를 자동 승인이나 환불액 확정으로 설명하지 않습니다. 운영자도 구매자가 처음 확인한 예상액을 승인 시 그대로 사용하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/component-cancellation-preview-and-changes.png" alt="취소 신청의 상품 금액·차감액·예상 취소액과 처리 경로. 구매자 정보는 가림"><figcaption></figcaption></figure>
+
 ## 3. 강좌는 구매 수강권의 실제 이용 근거 확인하기 <a href="#step-3" id="step-3"></a>
 
 일반 취소는 유효한 구매 수강권과 검증된 이용 근거를 기준으로 판단합니다. 화면의 학습 진도율이나 다른 주문에서 시청한 누적 기록을 이번 구매의 이용률로 대신 사용하지 않습니다.
