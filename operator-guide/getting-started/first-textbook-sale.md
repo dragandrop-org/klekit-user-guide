@@ -154,6 +154,12 @@
 
 결제 완료는 배송 대상 생성·실제 발송 완료가 아닙니다. 배송 대상이 없거나 조회가 실패해도 같은 주문을 다시 만들거나 수동 중복 배송을 만들지 않습니다. [주문·결제](../orders-and-shipping/order-and-payment-status.md)와 [구매 후 제공](../orders-and-shipping/content-fulfillment-check.md)을 참고합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/first-textbook-order-delivery-address-check.png" alt="운영자 배송 상세의 배송 대기 단계·교재 수량·수령 정보 위치. 개인정보·주문번호는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/first-textbook-payment-and-tracking-check.png" alt="운영자 배송 상세의 기존 결제 금액·빈 송장 입력란·배송 생성 이력. 개인정보·주문번호는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/first-textbook-student-shipment-check.png" alt="동일 교재의 수강생 배송 상세에서 상품 준비 중·총 1권·관련 주문을 대조하는 화면. 수령 정보·주문번호는 가림"><figcaption></figcaption></figure>
+
 ## 7. 출고·송장·발송 확인하기 <a href="#step-7" id="step-7"></a>
 
 이 단계는 [출고·송장](../orders-and-shipping/dispatch-and-tracking.md)의 현재 **배송 관리** 진행 방법과 업무 기준을 따릅니다. **송장 저장**은 정보 저장이며, **저장 후 발송 완료**는 송장을 저장한 뒤 발송 처리를 이어갑니다. 일부만 성공할 수 있으므로 송장·상태·이력과 실제 인계·외부 처리 결과를 각각 확인합니다. 사용할 사이트의 기능 제공 여부·권한·허용 대상과 실제 물류 결과가 확인되기 전에는 실행을 보류합니다.
@@ -171,6 +177,8 @@
 실제로 인계하지 않은 교재를 발송 완료로 기록하거나 중복 출고하지 않습니다.
 
 발송 상태 보정으로 최초 발송 사실이 없어지거나 출고 전 취소·주소 정정 자격이 복원되지 않습니다. 결과가 불명확하면 기존 배송·이력부터 확인하고 상태 되돌림/재발송으로 해결하지 않습니다. 결제대금 예치 서비스(에스크로) 등 외부 후속 처리도 내부 발송과 별도로 확인합니다. 학생 원 주문의 배송/주소 확인은 수강생 가이드의 [교재 배송과 배송지 확인하기](https://klekit.gitbook.io/learner-guide/orders/textbook-shipping-and-address)를 참고하되, 실제 화면과 처리 결과가 아직 확인되지 않은 항목은 담당자에게 확인합니다.
+
+<figure><img src="../.gitbook/assets/screenshots/first-textbook-tracking-dispatch-receipt.png" alt="수강생에게 표시되는 교재의 발송 완료·발송일·택배사 조회 버튼. 수령 정보·송장·주문번호는 가림"><figcaption></figcaption></figure>
 
 ## 자주 막히는 부분 <a href="#troubleshooting" id="troubleshooting"></a>
 

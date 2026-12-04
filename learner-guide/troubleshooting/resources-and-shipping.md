@@ -42,6 +42,8 @@
 
 자료 버튼은 여러 첨부파일의 주소를 순서대로 요청할 수 있습니다. **일부 창이 열렸어도 모든 파일의 다운로드 주소 발급과 실제 파일 저장·열기가 끝난 것은 아닙니다.** 반대로 마지막에 오류가 떠도 앞선 파일의 다운로드 주소 발급·이용 기록이 없었다고 단정할 수 없습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-resource-troubleshooting-attachments.png" alt="수업 옆에 자료 버튼이 표시되지 않는 강의실 목차 예시. 자료 제공 여부는 학원에 확인" width="545"><figcaption></figcaption></figure>
+
 ## 3. 내 자료의 상태와 발급 오류 확인하기 <a href="#step-3" id="step-3"></a>
 
 1. **내 자료**의 **전체**에서 찾고, 필요하면 **받음/미받음** 필터와 다른 페이지를 살펴봅니다.

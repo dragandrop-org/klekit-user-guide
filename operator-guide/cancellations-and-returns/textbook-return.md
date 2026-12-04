@@ -52,6 +52,10 @@
 
 수령·발송·수량이 불명확하면 해당 근거를 확인합니다. 원 배송을 미출고 상태로 되돌리거나 신청 수량·날짜를 임의 수정해 진행하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/textbook-return-request-and-dates.png" alt="기존 반품 예시의 결제 승인일과 취소 요청일 영역. 계정·구매자 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/textbook-return-receipt-versus-intake.png" alt="구매자 수령일은 미기록이고 반품 입고일만 기록된 검수 창. 입력값은 저장하지 않은 화면"><figcaption></figcaption></figure>
+
 ## 2. 수동 회수 준비와 승인 기록 남기기 <a href="#step-2" id="step-2"></a>
 
 1. 최신 신청·상태·처리 권한과 해당 신청의 적용 결과를 확인합니다. 적용 대기나 근거 불명확은 먼저 확인합니다.
@@ -94,6 +98,8 @@
 
 재입고 수량 0은 정상 값입니다. 하자 교재를 환불할 수 있다는 사실과 다시 판매할 수 있다는 판단은 다릅니다. 신청 수량이 2개이고 판매 가능한 교재가 1개라면 재입고 가능 수량은 1개로 구분하며, 실제 원 주문·재고 근거와 함께 확인합니다.
 
+<figure><img src="../.gitbook/assets/gifs/textbook-return-inspection-open-and-cancel.gif" alt="검수 창과 수령일 정정 항목을 열어 본 뒤 값을 저장하지 않고 취소하는 과정"><figcaption></figcaption></figure>
+
 ### 합격 기록 <a href="#section-7" id="section-7"></a>
 
 입고 후 검수값·사유를 확인하고 검수 합격을 기록합니다. 저장 후 최신 상세의 확인 수령일·귀책·비용·재입고 수량·이력을 다시 대조합니다. **검수 합격은 아직 환불·재입고 완료가 아닙니다.**
@@ -120,9 +126,15 @@
 
 **최초 배송비·안내 반품비·검수 확정 반품비·실제 차감액·최종 환불액을 나누어 확인합니다.** 무료배송이었다고 최초 발송비를 새로 더하거나 왕복 배송비를 임의로 적용하지 않습니다. 현재 [배송 설정](../orders-and-shipping/shipping-settings.md) 금액을 과거 원 주문 배송비·이미 확정한 비용 대신 사용하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/textbook-return-refund-preview-and-fees.png" alt="구매자 귀책 반품 예시의 확정 반품비 3,000원과 검수 기록. 계정·처리자 정보는 가림"><figcaption></figcaption></figure>
+
 확정 비용이 이번 취소 금액보다 커도 실제 차감은 금액 상한까지입니다. 클킷의 계산 결과를 사용하며 음수 환불이나 초과 비용의 자동 추가 청구를 안내하지 않습니다. 반품 조건을 충족하지만 환불액이 0원인 경우와 금액이 미확정인 경우는 다릅니다.
 
+<figure><img src="../.gitbook/assets/screenshots/textbook-return-buyer-fault-original-payment.png" alt="구매자 귀책 반품 예시의 원 결제 23,000원과 취소 금액 17,000원. 주문번호·구매자 정보는 가림"><figcaption></figcaption></figure>
+
 판매자에게 책임이 있는 사유로 일부 교재를 반품할 때, 과거 주문의 배송비를 어떻게 배분했는지에 대한 근거가 없으면 예상액이 미확정이거나 승인이 제한될 수 있습니다. 마지막 교재의 남은 최초 배송비도 이미 반환한 금액을 제외해 확인합니다. 현재 상품가·현재 정책으로 원 금액을 추정하지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/textbook-return-seller-fault-original-payment.png" alt="판매자 귀책 반품 예시의 상품 20,000원·최초 배송비 3,000원·취소 금액 23,000원. 주문번호·구매자 정보는 가림"><figcaption></figcaption></figure>
 
 반품비를 빼서 실제 환불액이 줄어들더라도, 남은 교재의 환불 기준 금액이 그만큼 늘어나는 것은 아닙니다. 반품 처리한 수량에 배분된 원래 교재 금액은 이미 처리된 원금으로 따로 반영됩니다. 따라서 이후 반품 가능액을 직접 다시 계산하지 않습니다.
 

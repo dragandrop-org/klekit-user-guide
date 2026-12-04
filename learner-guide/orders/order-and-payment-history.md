@@ -97,6 +97,10 @@
 
 현재 목록/상세는 **교환 요청중·교환 진행중·교환 거절·교환 완료** 표시도 구분합니다. 교환 완료는 환불 완료가 아니며 원래 배송과 새 배송, 실제 수령 여부와 교환 후 반영 결과를 따로 확인합니다. 결과 확인 중·콘텐츠 준비 중·입금 대기 등 주문 처리 안내도 결제/환불 배지와 별도입니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-payment-history-status.png" alt="강좌 주문 상세의 결제완료·구성 콘텐츠 이용 가능 표시와 할인·쿠폰을 반영한 85,000원 결제 요약. 주문번호는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-payment-history-purchased-course-check.png" alt="같은 예시 강좌를 수강 강좌 목록에서 찾아 수강 중·기간·0% 진도를 확인하는 화면"><figcaption></figcaption></figure>
+
 ## 6. 확인 목적에 맞게 이동하기 <a href="#step-6" id="step-6"></a>
 
 | 확인하려는 것 | 이어서 할 일 |

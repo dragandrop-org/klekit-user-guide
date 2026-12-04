@@ -122,6 +122,10 @@
 
 외부 재생기의 오류 문구가 항상 클킷의 별도 오류창에 표시되는 것은 아닙니다. 로그인 화면으로 이동했다면 로그인 후 내 학습에서 다시 수업을 찾고, 지원 브라우저/최소 버전·기기 수·속도 수치는 학원의 확인된 안내를 따릅니다.
 
+<figure><img src="../.gitbook/assets/screenshots/video-preparing-pc-1920.png" alt="일반 영상의 영상 준비 중입니다 안내와 오른쪽 커리큘럼이 보이는 PC 강의실"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/video-preparing-mobile-390.png" alt="390px 모바일 너비에서 영상 준비 중입니다 안내와 선택된 수업·커리큘럼이 보이는 화면" width="390"><figcaption></figcaption></figure>
+
 ## 학원에 문의할 때 <a href="#contact-academy" id="contact-academy"></a>
 
 먼저 **강좌·수업 제목, 화면 문구나 개인정보를 가린 캡처, 문제가 생긴 시각**을 알려 주세요. 알고 있다면 멈춘 구간과 화면/소리 중 어떤 문제인지도 적습니다. 학원에서 추가 확인을 요청하면 기기·브라우저, 영상 종류, 목차·전체화면에서만 발생하는지와 본인 확인에 필요한 최소 정보만 비공개 경로로 전달합니다.

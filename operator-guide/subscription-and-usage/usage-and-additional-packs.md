@@ -207,6 +207,8 @@ Free/비호환 플랜 전환으로 종료된 팩은 나중에 유료 플랜으�
 
 문의에는 대상 사이트, 확인 시각, 저장/시청 중 대상 항목, 현재/다음 팩, 화면 문구·처리 중 여부와 해당 금액을 적습니다. 비밀번호·카드 전체 번호·인증 키·카드 등록 주소·콘솔/요청 원문은 보내지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/quota-pack-quote-expired-warning.png" alt="추가 팩 견적 유효시간이 지나 만료 안내와 비활성 변경 적용 버튼이 표시된 화면. 팩 구매·청구·변경 적용 전 상태" width="384"><figcaption></figcaption></figure>
+
 ## 완료 후 확인 <a href="#completion-checklist" id="completion-checklist"></a>
 
 - [ ] 대상 사이트와 조회/소유자·청구 권한을 구분했습니다.

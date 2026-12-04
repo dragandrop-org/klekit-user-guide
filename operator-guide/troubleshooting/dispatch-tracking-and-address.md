@@ -65,6 +65,8 @@
 
 <figure><img src="../.gitbook/assets/screenshots/shipment-items-and-recipient.png" alt="배송 준비 상태의 주문 교재와 배송 수량 1개를 조회하는 예시"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/screenshots/shipment-ready-blocked-and-history-lock.png" alt="현재 배송 준비 표시와 취소·환불에 따른 발송 제한, 최초 발송 이력에 따른 주소 잠금이 함께 보이는 기존 배송. 개인정보·주문번호는 가림"><figcaption></figcaption></figure>
+
 ## 3. 송장 저장과 발송 결과 따로 확인하기 <a href="#step-3" id="step-3"></a>
 
 현재 상세의 **송장 저장**과 **저장 후 발송 완료**는 같은 결과가 아닙니다. **저장 후 발송 완료**는 송장을 저장한 뒤 발송 상태를 바꾸는 작업으로 이어질 수 있습니다. 이 버튼들은 확인용 조회가 아닙니다.
@@ -80,6 +82,8 @@
 송장 정정은 발송 상태 변경과 별도입니다. 택배사·송장을 고쳤다고 실제 접수/인계·택배사 기록·구매자 수령까지 자동 수정되는 것은 아닙니다. 담당자는 필요한 정정과 영향 범위를 확인한 뒤 [출고·송장 업무 기준](../orders-and-shipping/dispatch-and-tracking.md)에 따라 처리합니다.
 
 **발송 완료 표시와 실제 택배 인계가 다르면 먼저 사실을 확인합니다.** 오류 확인이나 배송지 잠금 해제를 위해 상태를 대기/준비로 되돌리거나 다시 발송 처리하지 않습니다. 상태 보정이 현재 송장 표시를 해제해도 최초 발송 이력이 없어지는 것은 아닙니다.
+
+<figure><img src="../.gitbook/assets/screenshots/troubleshooting-tracking-save-and-dispatch.png" alt="기존 배송의 저장된 택배사·송장 입력 영역과 최근 처리 이력. 개인정보·송장번호는 가렸으며 새 저장·발송은 하지 않은 조회 화면"><figcaption></figcaption></figure>
 
 ## 4. 배송 조회와 실제 물류 결과 확인하기 <a href="#step-4" id="step-4"></a>
 
@@ -135,6 +139,12 @@
 | CSV 건수/내용이 예상과 다름 | 적용된 검색/기간/상태·페이지 범위와 최신 원 내역 | 한 화면의 행 수와 전체 내보내기 대상 수를 같다고 보지 않음 |
 
 배송 CSV에는 수령인·연락처·주소 등 개인정보가 포함될 수 있습니다. 문제 확인용으로 내려받거나 일반 문의에 첨부하지 않습니다. 내보내기 성공 안내도 실제 기기 저장·파일 내용/권한·출고 완료를 보장하지 않습니다. CSV 업로드·자동 출고 기능이 있는 것처럼 안내하지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/shipment-history-load-failure-closeup.png" alt="배송 상세의 처리 이력을 불러오지 못한 실제 오류 안내와 다시 시도 버튼" width="480"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/gifs/shipment-history-read-only-failure-review.gif" alt="가상 배송 목록에서 기존 상세를 열고 처리 이력 조회 오류를 확인하는 과정. 송장 저장·발송·다시 시도는 실행하지 않음"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/gifs/shipment-existing-history-expand-and-collapse.gif" alt="다른 기존 배송에서 현재 상태·송장 정보를 살펴보고 전체 이력 8건을 펼쳤다가 최근 이력으로 돌아오는 조회 과정. 개인정보·송장번호는 가림"><figcaption></figcaption></figure>
 
 ## 7. 기다릴 조건과 문의할 조건 정리하기 <a href="#step-7" id="step-7"></a>
 

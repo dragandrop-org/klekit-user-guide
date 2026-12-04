@@ -45,6 +45,10 @@ PC의 **커리큘럼**, 모바일의 **목차**가 영상을 가리면 **패널 
 
 영상 영역의 오류만으로 기기 문제·원본 파일 문제·학원 설정·서버 문제 중 하나를 확정하지 않습니다. 재생 버튼을 눌렀는지와 실제 화면/소리가 시작되었는지도 나눠 기록합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/video-preparing-pc-1920.png" alt="일반 영상의 영상 준비 중입니다 안내와 오른쪽 커리큘럼이 보이는 PC 강의실"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/video-preparing-mobile-390.png" alt="390px 모바일 너비에서 영상 준비 중입니다 안내와 선택된 수업·커리큘럼이 보이는 화면" width="390"><figcaption></figcaption></figure>
+
 ## 3. 재생 버튼과 소리 확인하기 <a href="#step-3" id="step-3"></a>
 
 1. 제한 안내가 없는 올바른 수업인지 확인합니다. 목차 패널이 열려 있다면 닫고 영상 영역을 확인합니다.

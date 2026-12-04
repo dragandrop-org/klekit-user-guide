@@ -117,6 +117,10 @@
 
 **상품 선택을 바꾸면 적용 조건과 금액을 다시 확인합니다.** 최소 주문금액 아래로 내려가거나 기한이 지나면 쿠폰이 해제될 수 있습니다. 전부 선택 해제·상품 삭제 후에도 이전 할인이 유지된다고 가정하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-cart-coupon-selection.png" alt="사용 가능한 예시 쿠폰 한 장을 선택하고 할인액·최소 금액·기한을 확인하는 창"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-cart-coupon-application.png" alt="상품 20,000원에서 쿠폰 1,000원을 할인하고 배송비 3,000원을 더한 장바구니 합계 22,000원"><figcaption></figcaption></figure>
+
 ## 7. 적용이 안 되거나 금액이 달라질 때 <a href="#step-7" id="step-7"></a>
 
 | 안내·상황 | 확인할 것 | 다음 행동 |

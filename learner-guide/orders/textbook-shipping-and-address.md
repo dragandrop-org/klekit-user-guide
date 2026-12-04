@@ -24,6 +24,10 @@
 
 **결제완료는 배송 대상 생성·발송 완료를 뜻하지 않습니다.** 0원 주문도 실제 교재 제공 범위를 별도로 확인합니다. 배송 정보가 안 보인다는 이유로 같은 상품을 다시 구매하거나 새 주문서를 열어 주소를 바꾸려 하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-textbook-order-check.png" alt="배송 내역에서 교재 한 건의 상품 준비 중 상태와 총 1권을 확인하는 화면"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-textbook-order-shipment-detail.png" alt="교재 배송 상세의 상품·수량·받는 분 정보와 관련 주문 위치. 수령 정보·주문번호는 가림"><figcaption></figcaption></figure>
+
 ## 2. 배송 상태의 의미 구분하기 <a href="#step-2" id="step-2"></a>
 
 원 주문 상세의 **배송 정보**에서 해당 교재/배송을 확인합니다. 화면의 안내만으로 실제 택배 인계·수령을 확정하지 않습니다.

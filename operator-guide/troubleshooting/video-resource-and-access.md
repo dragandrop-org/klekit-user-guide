@@ -120,6 +120,10 @@
 
 시청 사용량이나 사이트 구독 관련 제한이 보이면 학원 운영자가 확인합니다. 학생에게 클킷 플랜/팩 구매를 요구하거나, 기존 권리를 바꿔 제한을 우회하지 않습니다. 사이트·구독/사용량 점검은 [사이트·구독·사용량 문제](site-subscription-and-usage.md)로 넘깁니다. 외부 영상은 일반 영상의 진도/이어보기와 같은 것으로 설명하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/video-preparing-pc-1920.png" alt="일반 영상의 영상 준비 중입니다 안내와 오른쪽 커리큘럼이 보이는 PC 강의실"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/video-preparing-mobile-390.png" alt="390px 모바일 너비에서 영상 준비 중입니다 안내와 선택된 수업·커리큘럼이 보이는 화면" width="390"><figcaption></figcaption></figure>
+
 ## 6. 자료가 없거나 다운로드가 안 될 때 <a href="#step-6" id="step-6"></a>
 
 **강의 첨부자료**인지 **별도 디지털 자료**인지 확인합니다. 자료 버튼이 없다고 파일이 삭제됐다고 판단하지 말고 담당자가 저장된 연결·공개/이용 상태와 조회 오류를 확인합니다.

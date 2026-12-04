@@ -119,6 +119,10 @@
 
 접근 제한은 기간 만료 외에도 지급·취소 여부와 수강 권한 상태에 따라 달라질 수 있습니다. 수강 권한을 직접 복구·이전하거나 제한을 우회하려 하지 않습니다. 기간·조회 문제가 불명확하면 **다시 구매하기**부터 누르지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/video-preparing-pc-1920.png" alt="일반 영상의 영상 준비 중입니다 안내와 오른쪽 커리큘럼이 보이는 PC 강의실"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/video-preparing-mobile-390.png" alt="390px 모바일 너비에서 영상 준비 중입니다 안내와 선택된 수업·커리큘럼이 보이는 화면" width="390"><figcaption></figcaption></figure>
+
 ## 학원에 문의할 때 <a href="#contact-academy" id="contact-academy"></a>
 
 학원 사이트 주소와 본인 계정 확인에 필요한 최소 정보, 강좌명과 선택한 수업 제목을 적습니다. 직접 구매했는지 학원에서 지급받았는지 설명하고, 구매했다면 원 주문번호도 알려 주세요. 시도한 시각, 선택한 필터와 표시된 이용 기간·안내 문구, 사용한 PC·휴대폰과 브라우저 종류를 함께 적습니다. 선택한 강좌와 열린 제목이 다르면 둘 다 적습니다.

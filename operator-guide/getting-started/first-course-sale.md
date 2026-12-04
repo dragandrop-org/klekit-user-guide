@@ -155,6 +155,10 @@
 
 상세 확인은 [구매 후 콘텐츠 지급](../orders-and-shipping/content-fulfillment-check.md)과 수강생 가이드의 [내 강의 찾고 수강 시작하기](https://klekit.gitbook.io/learner-guide/learning/find-course-and-start)·[PC·모바일에서 영상 보기](https://klekit.gitbook.io/learner-guide/learning/watch-on-desktop-and-mobile)·[수강 기간과 학습 현황 보기](https://klekit.gitbook.io/learner-guide/learning/access-period-and-progress)를 참고합니다. 실제 학생 계정으로 대신 접속하거나 확인용 이용 기록을 만들지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/first-course-order-entitlement-playback.png" alt="예시 강좌의 주문 상세에서 결제 금액·이용 가능 상태를 확인하는 수강생 화면. 주문번호는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/first-course-purchased-course-list.png" alt="예시 강좌가 수강 강좌 목록에 표시된 수강 중·90일·종료일·0% 진도 화면"><figcaption></figcaption></figure>
+
 ## 자주 막히는 부분 <a href="#troubleshooting" id="troubleshooting"></a>
 
 | 상황 | 먼저 확인할 것 |

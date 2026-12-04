@@ -140,6 +140,10 @@
 
 이 결과 확인은 수강생 상품 판매 준비·판매자 승인·정산계좌 등록과 별개입니다. 유료 구독 시작만으로 상품이 자동 판매되거나 기존 학생 결제가 변경되는 것은 아닙니다.
 
+<figure><img src="../.gitbook/assets/screenshots/plan-subscription-result-and-payment-check.png" alt="현재 Pro 구독의 플랜명·월 금액·구독 기간을 확인하는 화면. 계정과 카드 식별 표시는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/plan-subscription-existing-payment-history.png" alt="기존 Pro 구독과 갱신의 결제일·결제 상태·금액이 표시된 목록"><figcaption></figcaption></figure>
+
 ## 자주 막히는 부분 <a href="#troubleshooting" id="troubleshooting"></a>
 
 | 상황 | 먼저 확인할 것 |

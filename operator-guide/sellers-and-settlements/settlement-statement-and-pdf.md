@@ -25,7 +25,9 @@
 
 관리자 화면의 **결제/정산관리 → 정산 내역**에서 대상 회차의 상세를 확인합니다. 회차 찾는 방법은 [정산 금액·지급 상태 확인하기](settlement-amount-and-payout-status.md)를 따릅니다.
 
-**현재 확인한 정산 상세에는 명세서·PDF·CSV 다운로드 버튼이 없습니다.** 필요한 회차·버전과 제공 여부를 담당자에게 확인합니다. 다른 파일 주소·브라우저 인쇄·과거 CSV를 정식 명세서 발급으로 대신하지 않습니다.
+대상 회차 상세에 **정산명세서**가 표시되면 해당 확정본을 엽니다. 명세서 화면의 **PDF 다운로드**로 파일을 받을 수 있습니다. 금융 근거가 부족한 회차는 발급이 제한될 수 있으므로, 필요한 회차·버전과 제공 여부를 담당자에게 확인합니다. 다른 파일 주소·브라우저 인쇄·과거 CSV를 정식 명세서 발급으로 대신하지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/settlement-statement-available-detail-entry.png" alt="기존 확정 회차 상세의 정산명세서 진입 버튼. 계정·지급 계좌는 가림"><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/screenshots/settlement-statement-entry-and-version.png" alt="기존 확정 회차에서 금융 근거 부족으로 명세서 발급 버튼이 비활성인 화면. 정상 PDF 발급 완료 예시가 아님"><figcaption></figcaption></figure>
 
@@ -80,7 +82,7 @@
 
 ## 4. PDF 파일 확인하기 <a href="#step-4" id="step-4"></a>
 
-아래는 **명세서·PDF 기능이 화면에서 제공될 때 확인할 순서**입니다. 실제 버튼명과 제공 절차는 아직 확인이 필요합니다.
+명세서 화면의 **PDF 다운로드**를 이용합니다. 버튼이 없거나 발급 제한 안내가 나오면 대상 회차와 조회 권한을 담당자에게 확인하세요.
 
 1. 대상 회차의 확정본을 확인한 뒤 화면에서 제공하는 PDF 다운로드를 실행합니다.
 2. 다운로드한 파일을 PDF 뷰어로 열어 제목·상호·정산월·기간·버전·금액을 같은 확정 내역과 대조합니다.
@@ -90,6 +92,8 @@
 파일 이름이나 `.pdf` 확장자만으로 정상 파일인지 판단하지 않습니다. 열리지 않는 파일·오류 안내가 저장된 파일·CSV는 명세서 PDF가 아닙니다. 브라우저 인쇄 파일도 서비스의 PDF 다운로드 결과로 안내하지 않습니다.
 
 파일 크기나 파일 자체가 완전히 같아야 한다고 판단하지 않습니다. 문서 형식이 바뀐 경우에는 같은 형식의 문서끼리 비교하고 차이는 담당자에게 확인합니다.
+
+<figure><img src="../.gitbook/assets/screenshots/settlement-statement-pdf-download-entry.png" alt="확정 명세서 화면의 PDF 다운로드 버튼과 정산월·금액. 계정·정산번호는 가림. 실제 PDF 뷰어 화면은 아님"><figcaption></figcaption></figure>
 
 ## 5. 제한·오류가 있으면 <a href="#step-5" id="step-5"></a>
 

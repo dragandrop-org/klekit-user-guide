@@ -89,6 +89,10 @@
 
 패키지의 무료배송 여부를 판단할 때는 교재에 배분된 구성 금액과 상품 할인을 기준으로 합니다. 패키지 전체 가격을 교재 금액으로 간주하거나 운영자가 화면에서 새로 계산한 값으로 주문 배송비를 덮어쓰지 않습니다. 실제 주문에서는 클킷에서 확정한 배송비를 확인하세요.
 
+<figure><img src="../.gitbook/assets/screenshots/shipping-settings-fees-and-free-threshold.png" alt="교재 20,000원·쿠폰 할인 1,000원·배송비 3,000원의 결제 전 계산 예시"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/shipping-settings-free-shipping-order-preview.png" alt="교재 60,000원·쿠폰 할인 1,000원에 배송비가 무료로 표시된 결제 전 계산 예시"><figcaption></figcaption></figure>
+
 ## 4. 반품 배송비·교환 배송비 정하기 <a href="#step-4" id="step-4"></a>
 
 반품비와 교환비는 **서로 독립된 두 설정**입니다. 각각 0원 이상의 정수 원 단위로 준비합니다.

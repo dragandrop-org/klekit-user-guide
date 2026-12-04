@@ -104,6 +104,10 @@
 
 전체 강좌와 이관/해제 범위는 [운영자 지정·역할 관리하기](../members-and-operations/operator-assignment-and-roles.md)와 함께 확인합니다. 담당 강좌 전체를 확인하지 못했다면 역할 변경을 보류합니다. 견적에서 유지할 관리자를 선택하는 것으로 이 확인을 대신하지 않습니다. 후보·유지 인원·강좌/접근 영향이 확인되지 않으면 최종 변경을 보류합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/plan-change-retained-admin-quote.png" alt="플랜 변경 견적의 적용 시각·기능과 제공량 변경·유지 관리자 1/1 표시. 확인과 변경 적용 전 화면"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/plan-change-retained-admin-selection.png" alt="유지할 관리자 선택창에서 소유자가 필수 선택된 1/1 상태. 이름·이메일·검색어는 가림"><figcaption></figcaption></figure>
+
 ## 5. 상향 변경 요청 전 확인하기 <a href="#step-5" id="step-5"></a>
 
 - **카드 등록하고 계속**이 보이면 카드 등록이 필요합니다. 외부 인증/등록 후 돌아온 **최신 견적**을 다시 읽고 관리자 선택·동의를 재확인합니다.
@@ -168,6 +172,8 @@ Free 전환 예약은 사이트 중지/삭제·카드 삭제·학생 주문 환�
 | 결제 실패 안내와 재결제가 보여요 | 현재 갱신 실패와 유예·청구 결과를 먼저 확인합니다. **재결제**는 실제 청구 요청이며 상태 조회/예약 취소 버튼이 아닙니다 |
 
 문의에는 대상 사이트, 확인한 시각, 현재/변경 또는 예약 플랜, 화면 문구·이번 금액과 처리 중 여부를 적습니다. 비밀번호·카드 전체 번호·인증 키/카드 등록 주소·콘솔/요청 원문은 보내지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/plan-change-quote-expired-warning.png" alt="플랜 견적 유효시간이 지나 만료 안내와 비활성 변경 적용 버튼이 표시된 화면. 동의·플랜 변경·예약은 하지 않음"><figcaption></figcaption></figure>
 
 ## 완료 후 확인 <a href="#completion-checklist" id="completion-checklist"></a>
 

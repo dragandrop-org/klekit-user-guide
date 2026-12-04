@@ -109,6 +109,8 @@
 
 <figure><img src="../.gitbook/assets/screenshots/component-cancellation-preview-and-changes.png" alt="취소 신청 상세의 예상 금액·차감액과 취소 가능 여부 표시. 구매자 정보는 가림"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/gifs/cancellation-approve-and-recheck.gif" alt="기존 신청에서 최신 취소 금액·과세·면세를 확인하고 최종 승인 없이 닫는 과정. 계정·구매자·처리자 정보는 가림"><figcaption></figcaption></figure>
+
 ## 5. 거절 사유를 남기고 적용 결과 확인하기 <a href="#step-5" id="step-5"></a>
 
 거절은 환불 실행이 아니라 해당 신청을 받아들이지 않는 처리입니다. 거절 상태와 기존 이용 제한 해제 완료를 구분합니다.

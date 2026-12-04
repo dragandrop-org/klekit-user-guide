@@ -48,6 +48,8 @@
 
 수량별 원 단위 배분과 이미 처리한 금액 때문에 단가에 수량을 곱한 값과 취소액이 다를 수 있습니다. 남은 상품 가격을 다시 정하거나 원 주문 할인·쿠폰·세금 정보를 수정하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/component-cancellation-target-and-quantity.png" alt="구매자 주문 상세의 강좌·교재 구성품, 구매 수량과 구매 당시 배분액. 표시 금액은 예상 환불액이 아님" width="534"><figcaption></figcaption></figure>
+
 ## 2. 예상 취소액과 처리 경로 확인하기 <a href="#step-2" id="step-2"></a>
 
 **현재 신청 화면의 제공 여부와 처리 결과는 아직 확인되지 않았습니다.** 담당자가 해당 신청 경로를 확인한 경우에만 아래 항목을 참고합니다. 화면이 없거나 안내가 다르면 진행하지 말고 담당자에게 확인하세요.
@@ -129,6 +131,8 @@
 하자·오배송 등 판매자 귀책은 별도 근거와 처리 조건을 확인합니다. 단순 변심 기한만으로 일괄 거절하거나 사유 선택만으로 전액 환불·교환 완료를 확정하지 않습니다. 반품의 확인 수령일·검수 입력과 교환 단계 입력은 서로 다릅니다.
 
 발송 후 회수·검수·반품비·재입고는 [교재 반품 처리하기](textbook-return.md), 동일 교재 교환의 수동 재배송·수령·동기화는 [교재 교환 처리하기](textbook-exchange.md)를 확인하세요. 반품을 출고 전 취소로 처리하거나 원 배송 상태를 되돌리지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/textbook-dispatch-and-shipping-refund-basis.png" alt="기존 교재 주문의 출고 차단·자동 취소 완료 표시와 상품 20,000원·취소 금액 23,000원. 구매자 정보는 가림"><figcaption></figcaption></figure>
 
 ## 6. 귀책 인정과 이용 기록 이의 심사하기 <a href="#step-6" id="step-6"></a>
 

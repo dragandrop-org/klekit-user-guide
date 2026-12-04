@@ -74,6 +74,8 @@
 | 보완 요청 | 요청된 정보·서류를 확인하고 해당 위치에서 수정·저장 | 버튼을 눌러 이동한 것과 보완 제출 완료는 다름 |
 | 승인 완료 | 판매 준비 조건과 정산 관련 안내를 추가 확인 | 승인 표시만으로 상품 판매 시작·지급 완료가 아님 |
 
+<figure><img src="../.gitbook/assets/screenshots/seller-approved-and-settlement-readiness.png" alt="판매자 승인 완료 예시의 정산 준비 상태와 최근 거래별 확인 결과. 계정·셀러 식별정보는 가림"><figcaption></figcaption></figure>
+
 ### 보완 요청을 받았다면 <a href="#section-7" id="section-7"></a>
 
 1. 보완 항목과 사유를 확인합니다. 모든 보완이 파일 재첨부를 뜻하는 것은 아닙니다.

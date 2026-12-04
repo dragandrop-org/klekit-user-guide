@@ -59,6 +59,10 @@
 
 실제 서비스 화면과 주소·배송비 반영 결과는 아직 확인이 필요합니다. 현재 안내된 흐름에서는 배송 정보 확인이 끝날 때까지 배송 상품의 주문 생성이 보류됩니다. 확인 후에는 유료 결제 또는 최종 0원 주문 처리가 이어질 수 있습니다. 확인 뒤 주소를 바꾸려고 원 주문을 반복 생성하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-checkout-shipping-boundary.png" alt="교재 포함 주문서의 배송지 확인 전 화면과 상품·쿠폰·배송비를 포함한 최종 금액. 수령 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-checkout-free-shipping-preview.png" alt="교재 금액 60,000원에 쿠폰 1,000원을 적용한 무료배송 주문서 미리보기. 결제·배송지 확인 전 상태"><figcaption></figcaption></figure>
+
 ## 3. 유료 상품 결제하기 <a href="#step-3" id="step-3"></a>
 
 1. 주문서의 최종 금액과 구매 내용을 확인합니다. **구매조건·개인정보처리방침**에서 필요한 내용을 읽습니다.
@@ -69,6 +73,8 @@
 6. 결과가 표시되면 주문번호·금액을 기록하고 아래 원 주문 확인 단계로 이동합니다. 카드/은행 알림과 사이트 결과가 다르면 재결제하지 않습니다.
 
 **에스크로**는 결제한 돈을 결제업체 등이 보관했다가 상품을 받은 뒤 판매자에게 지급하는 방식입니다. 에스크로 선택이나 특정 결제수단의 실제 제공 여부와 상세 절차는 아직 확인이 필요하므로, 화면에 없는 체크박스나 결제수단이 제공된다고 가정하지 않습니다. 결제 방식이나 선택 항목이 불명확하면 결제를 반복하지 말고 학원에 확인하세요.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-checkout-method-and-agreements.png" alt="TEST 결제수단 선택 영역과 체크하지 않은 필수 동의·비활성 결제 버튼"><figcaption></figcaption></figure>
 
 ## 4. 무료 상품 또는 최종 0원 주문 신청하기 <a href="#step-4" id="step-4"></a>
 
@@ -125,6 +131,10 @@
 실패 화면에는 **다시 결제하기·장바구니로 돌아가기**가 있을 수 있습니다. 이는 기존 주문의 취소·실패 확정이나 안전한 재시도를 보장하는 버튼이 아닙니다. **실패/미승인 여부가 확인된 뒤에만** 학원의 안내에 따라 다시 진행합니다. 장바구니로 돌아와도 진행 중이던 결제를 같은 상태에서 이어갈 수 있다고 가정하지 않습니다.
 
 가상계좌 제공 여부와 입금 계좌·기한의 확인 방법은 아직 확인되지 않았습니다. 해당 수단을 이용하려면 학원에 먼저 확인하고, 다른 주문이나 메시지의 계좌로 대신 입금하지 마세요. 입금대기는 결제 결과를 확인할 수 없는 상태와 다르며, 자동 취소·복구 시각이나 즉시 수강이 보장되는 것은 아닙니다.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-existing-order-expired.png" alt="기존 주문 상세의 만료 상태와 결제 미완료 안내. 계정·주문번호는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-existing-order-expired-warning.png" alt="결제가 완료되지 않았다는 안내와 구매 내역에서 상태를 확인하라는 문구" width="544"><figcaption></figcaption></figure>
 
 ### 결제 결과 안내를 읽을 때 <a href="#section-9" id="section-9"></a>
 

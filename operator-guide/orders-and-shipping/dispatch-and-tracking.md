@@ -107,6 +107,8 @@
 
 <figure><img src="../.gitbook/assets/screenshots/shipment-carrier-and-tracking.png" alt="기존 발송 건의 택배사·송장번호·정정 사유 입력란 확대 화면. 수령인과 송장번호는 가림"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/screenshots/troubleshooting-tracking-save-and-dispatch.png" alt="기존 배송에서 택배사·송장 정보와 최근 이력을 확인하는 화면. 개인정보·송장번호는 가렸으며 입력·저장·발송은 하지 않음"><figcaption></figcaption></figure>
+
 ## 5. 실제 인계 확인·발송 결과 재확인하기 <a href="#step-5" id="step-5"></a>
 
 실제 포장·택배 인계 사실을 확인한 뒤, 담당자와 확인한 화면·순서에 따라 발송 처리합니다. 송장 발급만으로 물건이 택배사에 인계됐다고 판단하지 않습니다.
@@ -147,6 +149,8 @@
 변경 뒤 처리자·시각·변경 전후 상태·송장을 이력에서 대조합니다. 사유 메모는 선택 항목으로 안내하고 있으나 실제 화면의 입력 방식은 아직 확인되지 않았습니다. 필요한 기록 방법은 담당자에게 확인하세요. 과거 이력이 없으면 현재 상태로 가짜 이력을 만들거나 정확한 발송 시각을 추정하지 않습니다.
 
 <figure><img src="../.gitbook/assets/screenshots/shipment-address-restrictions-and-history.png" alt="기존 배송의 발송 완료 표시와 최초 발송 후 배송지 변경 제한. 수령 정보와 계정은 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/shipment-existing-history-expanded.png" alt="기존 배송의 전체 이력 8건과 송장·상태 변경 종류 및 시각. 계정·처리자·주문번호·송장번호는 가림"><figcaption></figcaption></figure>
 
 ### 출고 CSV는 내보내기입니다 <a href="#section-13" id="section-13"></a>
 
