@@ -160,6 +160,8 @@
 
 문의에는 대상 사이트, 확인한 시각, 현재/선택 플랜, 화면 문구와 처리 중 여부를 적습니다. 비밀번호·인증번호·카드 전체 번호·카드 등록용 주소나 인증 키는 보내지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/plan-permission-eligibility-and-result-errors.png" alt="신청 전 변경 견적에 표시된 Growth 무료체험 가능 안내와 체험 버튼 예시. 오류나 신청 완료 화면은 아니며 계정·카드 정보는 가림"><figcaption></figcaption></figure>
+
 ## 완료 후 확인 <a href="#completion-checklist" id="completion-checklist"></a>
 
 - [ ] 대상 사이트와 구독 결제자에 연결된 소유자/조회 역할을 구분했습니다.

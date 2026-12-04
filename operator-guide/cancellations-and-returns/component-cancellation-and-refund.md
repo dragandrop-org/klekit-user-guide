@@ -111,6 +111,8 @@
 
 신청 전 예상액을 확인한 뒤 URL이 발급되면 일반 취소 조건이 달라질 수 있습니다. 접수됐다는 이유만으로 승인 시점의 기간·발급·권리 확인을 생략하지 않습니다. 취소 가능 여부를 확인하려고 실제 자료를 시험 다운로드하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/digital-cancellation-period-and-url-history.png" alt="디지털 콘텐츠 이용 내역의 파일 v1과 URL 발급·만료 시각 예시. 학생·계정 정보는 가림. 주문별 취소 기간이나 환불 판정 화면은 아님"><figcaption></figcaption></figure>
+
 ## 5. 교재는 실제 발송 여부와 배송비 확인하기 <a href="#step-5" id="step-5"></a>
 
 | 배송 근거 | 이어서 할 업무 |
