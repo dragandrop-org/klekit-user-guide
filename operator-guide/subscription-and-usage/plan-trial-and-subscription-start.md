@@ -125,6 +125,10 @@
 
 **적용 시점, 결제 금액, 기능 및 한도 변경 내용을 확인했습니다** 동의와 **변경 적용**은 실제 유료 변경 요청으로 이어집니다. 실제 적용·결제 결과는 아직 확인되지 않았으므로 **최종 실행을 보류**합니다. 대상·금액·적용 시점을 담당자에게 먼저 확인하고, 견적 내용만 확인했다면 **취소**로 닫습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/plan-free-to-paid-quote-and-card-state.png" alt="Free에서 Basic으로 변경하기 전 견적의 이번·다음 금액과 세금·유효시간. 동의는 선택하지 않았고 변경 적용 전 상태"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/gifs/plan-free-to-paid-preview-and-cancel.gif" alt="기존 Free 플랜에서 Basic 변경 견적을 열어 읽고 취소하는 과정. 체험·카드 등록·유료 변경은 하지 않음"><figcaption></figcaption></figure>
+
 ## 6. 유료 시작 결과 확인하기 <a href="#step-6" id="step-6"></a>
 
 승인된 범위에서 유료 변경을 요청한 경우 **접수·처리 중·실패·실제 적용**을 나눠 확인합니다.

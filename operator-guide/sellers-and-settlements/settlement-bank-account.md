@@ -27,6 +27,8 @@
 
 관리자 화면의 **결제/정산관리 → 정산 설정**으로 이동합니다. 계좌 등록이 필요한 경우 계좌 입력 영역이 표시됩니다.
 
+<figure><img src="../.gitbook/assets/screenshots/settlement-bank-account-form.png" alt="계좌 등록이 필요한 정산 설정의 빈 예금주명·생년월일·은행·계좌번호와 선택 첨부 영역. 인증·저장 전 상태"><figcaption></figcaption></figure>
+
 ## 1. 계좌 정보 입력하기 <a href="#step-1" id="step-1"></a>
 
 1. **예금주명**에 계좌의 예금주 이름을 입력합니다.
