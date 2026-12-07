@@ -95,6 +95,12 @@
 
 <figure><img src="../.gitbook/assets/screenshots/settlement-statement-pdf-download-entry.png" alt="확정 명세서 화면의 PDF 다운로드 버튼과 정산월·금액. 계정·정산번호는 가림. 실제 PDF 뷰어 화면은 아님"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/gifs/settlement-statement-download-and-open.gif" alt="확정 명세서 화면과 PDF 다운로드 중 화면, 실제 내려받은 PDF의 첫·마지막 페이지를 순서대로 연결한 예시. 계정·정산 및 주문 식별정보·검증값은 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/settlement-statement-pdf-comparison.png" alt="실제 내려받은 정산명세서 PDF 1/28쪽. 2026년 8월 확정 버전 1의 금액·집계 기간과 상호. 정산·판매자 식별정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/settlement-statement-pdf-last-page.png" alt="같은 정산명세서 PDF의 마지막 28/28쪽. 한글·음수 부호·문서 안내와 마지막 쪽수. 원천 식별정보·검증값은 가림"><figcaption></figcaption></figure>
+
 ## 5. 제한·오류가 있으면 <a href="#step-5" id="step-5"></a>
 
 | 상황 | 확인할 것 |
