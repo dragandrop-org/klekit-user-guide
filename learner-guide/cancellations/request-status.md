@@ -130,6 +130,8 @@
 | 교환 완료인데 환불이 없어요 | 동일 교재 교환인지 먼저 확인합니다. 교환 완료를 환불 완료로 읽지 않고 교재/수량·수령·비용을 확인합니다 |
 | 주문을 찾을 수 없습니다. | 상세 화면에서 돌아가기를 누른 뒤 내 목록과 로그인한 계정을 확인합니다. 조회 실패도 같은 안내일 수 있어 주문 삭제·타인 주문 접근으로 단정하지 않습니다 |
 
+<figure><img src="../.gitbook/assets/screenshots/learner-request-status-errors-and-inquiry.png" alt="취소 신청의 처리 결과를 묻는 가상 1:1 문의 작성 예시. 주문번호·연락처 없이 작성하고 등록하지 않은 화면. 계정 정보는 가림"><figcaption></figcaption></figure>
+
 ## 학원에 문의할 때 <a href="#contact-academy" id="contact-academy"></a>
 
 [사이트에 1:1 문의하기](../communication/site-inquiries.md)에서 같은 주문·신청의 결과를 문의합니다. 로그인할 수 없으면 학원의 별도 연락처를 이용합니다. 문의 자체는 정식 취소/반품/교환 신청·철회·환불·회수 예약이나 기한 연장이 아닙니다.
