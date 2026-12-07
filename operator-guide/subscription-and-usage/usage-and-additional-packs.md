@@ -138,6 +138,10 @@
 
 청구 확인은 **팩 결제 내역 및 구독 관리** 또는 **구독 관리 → 구독 결제 내역**을 사용합니다. 감소·0원·실패·진행 중 작업 전체 목록은 아니므로 행이 없다는 이유만으로 요청이나 청구가 없었다고 판단하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/quota-pack-current-and-next-period-results.png" alt="현재 추가 시청시간 팩 5,000시간·총 5,050시간과 다음 갱신 추가 팩 6,000시간·총 6,050시간 핵심 구간. 개인정보가 없는 영역을 발췌했으며 팩 변경은 실행하지 않음"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/gifs/quota-pack-current-next-and-existing-payments-review.gif" alt="현재·다음 갱신 팩을 읽고 기존 사용량 팩 결제 목록을 조회한 뒤 같은 화면으로 돌아오는 3장면. 계정 정보는 가렸으며 변경·결제·환불은 실행하지 않음"><figcaption></figcaption></figure>
+
 ## 6. 자동 갱신·실패 상태 확인하기 <a href="#step-6" id="step-6"></a>
 
 팩은 **월 구독 · 자동 갱신** 방식입니다. 사용량을 다 썼다고 새 팩이 자동 추가 구매되는 방식은 아닙니다.

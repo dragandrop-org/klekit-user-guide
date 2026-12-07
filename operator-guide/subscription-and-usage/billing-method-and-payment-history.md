@@ -151,6 +151,8 @@
 
 현재 보유 팩/다음 수량과 한도는 **사용량 및 팩**에서 별도로 대조합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/quota-pack-payment-original-and-net-amount.png" alt="기존 사용량 팩 결제 목록의 결제일·유형·결제 완료 상태·목록 금액 핵심 구간. 계정 정보는 가렸으며 상세 최종액과 환불 결과는 확인하지 않은 화면"><figcaption></figcaption></figure>
+
 ### 환불 내역과 신청 진입은 다릅니다 <a href="#section-11" id="section-11"></a>
 
 **환불 내역**에서 해당 수량·금액과 표시 시각·상태를 함께 읽습니다. 시각은 처리 기록의 갱신 시각일 수 있어 카드사 입금 시각이나 최초 신청 시각으로 단정하지 않습니다.
