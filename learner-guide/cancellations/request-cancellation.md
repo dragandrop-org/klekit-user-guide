@@ -95,6 +95,8 @@
 
 처리 결과가 불명확하면 같은 주문·신청을 기준으로 확인합니다. 새로고침 후 안내가 사라졌거나 오류가 나더라도 성공/실패를 임의 확정하거나 중복 신청하지 않습니다. 증빙 확인은 [영수증과 거래명세서 확인하기](../orders/receipt-and-invoice.md)를 참고합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-cancellation-request-and-refund-status.png" alt="기존 교재 취소 처리 현황의 신청됨 상태·구성품 한 개·수량과 예상 취소액. 연락처는 가림"><figcaption></figcaption></figure>
+
 ## 5. 상황별로 학원에 문의하기 <a href="#step-5" id="step-5"></a>
 
 | 상황 | 먼저 전달할 내용 |

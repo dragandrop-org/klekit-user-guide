@@ -77,6 +77,8 @@
 
 원 주문에 **취소·반품·교환 신청** 영역이 표시되어 신청 정보를 확인할 수 있다면, 신청별 대상/수량·유형·상태·금액과 표시되는 최신 처리 사유를 읽습니다. 전체 이력이나 별도 상세 화면, 철회·수정·재신청 기능이 모두 제공된다고 가정하지 않습니다. 정보가 없거나 불명확하면 원 주문·대상과 접수 안내 문구·시각을 학원에 전달합니다. 신청 ID를 추측하거나 타인의 링크로 확인하려 하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-request-status-component-workflow.png" alt="읽기 전용 취소 현황에서 신청 구성품·수량·현재 상태와 예상 취소액을 확인하는 화면. 연락처는 가림"><figcaption></figcaption></figure>
+
 ## 4. 반품·교환의 물류 결과 확인하기 <a href="#step-4" id="step-4"></a>
 
 | 유형 | 구분할 결과 |
@@ -92,6 +94,8 @@
 
 회수 주소·방법·비용과 교재 상태 확인은 [교재 반품·교환 신청하기](request-return-or-exchange.md), 원 주문 배송과 배송지는 [교재 배송과 배송지 확인하기](../orders/textbook-shipping-and-address.md)를 참고합니다. 학생용 배송/수령 확정 버튼이 있다고 가정하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-request-status-return-inspection-and-refund.png" alt="기존 반품 주문에 표시된 검수 완료 단계와 처리 금액. 실제 결제수단의 환불 내역을 보여주는 화면은 아님"><figcaption></figcaption></figure>
+
 ## 5. 금액과 실제 환불·이용 결과 대조하기 <a href="#step-5" id="step-5"></a>
 
 | 확인할 것 | 구분 |
@@ -106,6 +110,10 @@
 완료된 대상·수량을 확인하고 다른 구성품·다른 구매의 권리까지 취소됐다고 생각하지 않습니다. 이용 결과를 시험하려고 영상을 추가 재생하거나 자료 URL을 새로 발급받지 않습니다. 저장한 파일이 취소로 원격 삭제되는 것도 아닙니다.
 
 필요한 증빙 확인은 [영수증과 거래명세서 확인하기](../orders/receipt-and-invoice.md)를 참고합니다. 영수증 버튼이 있거나 명세서를 열 수 있다는 사실만으로 이번 신청의 금액·환불 반영이 맞다고 확정하지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-request-status-amount-and-completion.png" alt="기존 반품 신청의 대상·수량과 확정 취소액 표시. 연락처는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-request-status-original-payment-comparison.png" alt="같은 반품 주문의 원 결제 요약에서 상품 금액·배송비·전체 반품 표시를 확인하는 화면"><figcaption></figcaption></figure>
 
 ## 상태가 안 보이거나 결과가 다를 때 <a href="#section-7" id="section-7"></a>
 

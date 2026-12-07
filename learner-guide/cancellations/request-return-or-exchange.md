@@ -107,6 +107,8 @@
 
 반품 완료 안내와 실제 환불이 다르면 같은 신청·확정 금액·확인 시각을 알려 문의합니다. 증빙은 [영수증과 거래명세서 확인하기](../orders/receipt-and-invoice.md)를 참고합니다.
 
+<figure><img src="../.gitbook/assets/gifs/learner-return-exchange-status-navigation.gif" alt="기존 교환 주문에서 읽기 전용 신청 현황의 대상·수량과 검수·재발송 준비 단계를 확인하고 돌아오는 과정"><figcaption></figcaption></figure>
+
 ## 6. 상황별로 학원에 문의하기 <a href="#step-6" id="step-6"></a>
 
 | 상황 | 먼저 전달할 내용 |

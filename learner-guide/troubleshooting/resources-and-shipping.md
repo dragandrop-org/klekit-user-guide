@@ -99,6 +99,8 @@
 
 택배 조회가 필요한 경우 학원이 안내한 공식 경로를 이용합니다. 출처가 불명확한 메시지의 배송 링크·추가 결제 요청은 따르지 않고 학원에 확인합니다. 택배사의 수령 표시와 실제 교재를 받은 상황도 나눠 전달합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-shipping-troubleshooting-status.png" alt="기존 교재 주문의 배송 정보에서 상품 준비 중 상태와 총 수량을 확인하는 화면. 계정·주문번호·수령 정보는 가림"><figcaption></figcaption></figure>
+
 ## 6. 배송지가 다르거나 교재가 잘못 왔을 때 <a href="#step-6" id="step-6"></a>
 
 | 상황 | 학원에 전달할 내용 | 먼저 하지 않을 일 |
