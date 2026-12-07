@@ -83,6 +83,10 @@
 
 이 단계의 사이트 설명과 생성 후 [사이트 기본 정보·SEO 설정](../site-and-communication/site-basic-information.md)은 구분합니다. 화면은 설명을 SEO 메타데이터(검색엔진에 전달할 페이지 정보)로 활용한다고 안내하지만, **저장만으로 검색 결과·공유 문구·홈페이지 본문까지 모두 반영됐다고 판단하지 않습니다.** 생성 후 실제 저장값과 방문자 결과를 별도로 확인합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/site-operating-information.png" alt="운영정보 설정의 대표 과목 수학·예시 설명 27/120자와 이전·다음 버튼. 저장 전 화면이며 계정 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/gifs/site-operating-information-input-and-reset.gif" alt="운영정보에 예시 과목·설명을 입력하고 저장하지 않은 채 새로고침해 원래 빈 상태로 돌아오는 3장면. 계정 정보는 가림"><figcaption></figcaption></figure>
+
 ## 5. 템플릿과 플랜 시작 구분하기 <a href="#step-5" id="step-5"></a>
 
 | 단계 | 확인할 것 | 뜻하지 않는 것 |
