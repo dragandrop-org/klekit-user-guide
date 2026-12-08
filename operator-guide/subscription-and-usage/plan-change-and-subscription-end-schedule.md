@@ -147,6 +147,10 @@ Free 전환 예약은 사이트 중지/삭제·카드 삭제·학생 주문 환�
 
 청구는 **구독 결제 내역**에서 확인합니다. 이 목록은 실패·진행 중·0원 작업 전체 목록이 아니므로 행이 없다는 이유만으로 요청이나 청구가 없었다고 판단하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/plan-change-applied-versus-scheduled-result.png" alt="현재 Pro 플랜과 Basic 적용 예정일이 함께 표시된 예약 예시. 계정·카드 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/plan-current-and-scheduled-result-detail.png" alt="현재 플랜·구독 기간과 다음 플랜 적용 예정일 확대"><figcaption></figcaption></figure>
+
 ### 변경 예약을 취소하려면 <a href="#section-10" id="section-10"></a>
 
 남은 예약과 현재 플랜을 다시 읽고 소유자에게 **예약을 없애고 현재 플랜을 계속 이용하려는 것인지** 확인합니다. **변경 예약 취소**가 표시되고 클킷에서 취소를 허용하는 상태에서만 가능한 작업입니다.
@@ -154,6 +158,8 @@ Free 전환 예약은 사이트 중지/삭제·카드 삭제·학생 주문 환�
 현재 버튼은 **누르는 즉시 실제 취소 요청**을 보내며 추가 확인 창이 없을 수 있습니다. 실제 취소 결과가 아직 확인되지 않았으므로 **최종 실행을 보류**합니다. 예약을 취소해야 한다면 담당자에게 처리 방법을 먼저 확인하세요.
 
 실제로 취소 요청을 했다면 처리 결과와 최신 화면에서 예약이 제거됐는지, 현재 플랜·기간이 유지되는지 확인합니다. 결과가 불명확하면 버튼을 다시 누르지 말고 담당자에게 확인합니다. 이미 적용된 변경을 원래 플랜으로 복구하거나 과거 청구를 취소하는 기능은 아닙니다.
+
+<figure><img src="../.gitbook/assets/screenshots/plan-change-schedule-cancel-state.png" alt="Basic 적용 예정일과 변경 예약 취소 버튼. 취소 요청 전 화면"><figcaption></figcaption></figure>
 
 ## 자주 막히는 부분 <a href="#troubleshooting" id="troubleshooting"></a>
 

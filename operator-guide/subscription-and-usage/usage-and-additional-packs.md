@@ -192,6 +192,10 @@ Free/비호환 플랜 전환으로 종료된 팩은 나중에 유료 플랜으�
 
 팩 축소/종료 예약은 별도 작업입니다. 환불 성공만으로 원하는 다음 갱신 설정까지 모두 정리됐다고 가정하지 말고 **사용량 및 팩**에서 최신 설정도 확인합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/quota-pack-refund-quota-impact-and-result.png" alt="미사용 팩 환불 수량·예상액·사용량과 환불 전후 한도 미리보기. 최종 신청 전이며 계정·결제·주문 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/gifs/quota-pack-refund-quantity-impact-preview.gif" alt="환불 수량 1개와 2개의 예상 금액·환불 후 한도를 비교하는 예시. 최종 신청 전"><figcaption></figcaption></figure>
+
 ## 자주 막히는 부분 <a href="#troubleshooting" id="troubleshooting"></a>
 
 | 상황 | 먼저 확인할 것 |

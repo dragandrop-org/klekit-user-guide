@@ -167,6 +167,10 @@
 
 환불 가능 수량만 보고 바로 신청하지 않습니다. 수량/예상액·환불 후 한도·신청과 최종 결과는 [사용량 팩 환불 안내](usage-and-additional-packs.md)를 따릅니다. 청구 내역만 확인하려는 경우에는 환불 창을 열거나 신청하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/quota-pack-refund-history-and-eligibility.png" alt="팩 결제 예시의 환불 내역·최종 금액과 미사용 팩 환불 자격. 계정·결제 ID·주문번호는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/quota-pack-refund-history-and-eligibility-detail.png" alt="환불 완료 1개·29,000원 내역과 별도로 표시되는 환불 가능 수량·기한 확대"><figcaption></figcaption></figure>
+
 ## 8. 영수증 제공 여부 확인하기 <a href="#step-8" id="step-8"></a>
 
 상세의 **영수증 보기**가 제공되면 별도 승인된 범위에서 외부 영수증의 해당 거래·금액/상태를 확인합니다. 플랜과 팩의 영수증은 각 청구 건별로 확인하며 하나의 월 통합 영수증으로 안내하지 않습니다.

@@ -69,6 +69,12 @@
 
 중지·재개 시 접근 범위와 구독 조건은 아직 확인되지 않았으므로 **실제 재개 실행은 보류**하고 담당자에게 확인합니다. 일반 전환은 운영중과 운영 중지 사이에서만 가능하므로, 제재 해제·삭제 복구·구독 재시작을 대신하지 않습니다. 재개 성공 메시지만으로 페이지 발행·상품 판매·학생 수강권·청구가 함께 정상화됐다고 안내하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/site-resume-inactive-before-confirm.png" alt="저장된 운영 중지·비공개 상태의 예시. 계정 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/site-resume-confirm-and-cancel.png" alt="운영 중 선택 뒤 표시되는 운영 재개 확인창. 최종 확인 전이며 계정 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/site-resume-confirm-before-submit-detail.png" alt="운영 재개 확인창의 취소·확인 위치 확대. 실제 재개 요청 전"><figcaption></figcaption></figure>
+
 ## 4. 삭제 전에 확인할 조건 <a href="#step-4" id="step-4"></a>
 
 > **삭제 실행 보류:** 삭제는 되돌릴 수 없는 작업으로 취급합니다. **활성 수강권·처리 중 환불·구독 작업·자료 보존·학생 안내**를 확인하지 못했다면 진행하지 않습니다. 화면에 표시되는 조건만으로는 전체 삭제 가능 여부를 판단할 수 없고 삭제 절차의 안전성도 아직 확인되지 않았으므로, 실제 비밀번호 입력·동의·최종 확인은 보류합니다.

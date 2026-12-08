@@ -74,6 +74,10 @@
 | 보완 요청 | 요청된 정보·서류를 확인하고 해당 위치에서 수정·저장 | 버튼을 눌러 이동한 것과 보완 제출 완료는 다름 |
 | 승인 완료 | 판매 준비 조건과 정산 관련 안내를 추가 확인 | 승인 표시만으로 상품 판매 시작·지급 완료가 아님 |
 
+<figure><img src="../.gitbook/assets/screenshots/seller-review-and-revision-status.png" alt="심사 중 예시의 제출일·현재 상태와 제출 항목. 계정 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/seller-review-pending-status-detail.png" alt="심사 중 상태 안내와 제출 항목 확대. 화면의 예상 소요는 승인 기한을 보장하지 않음"><figcaption></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/screenshots/seller-approved-and-settlement-readiness.png" alt="판매자 승인 완료 예시의 정산 준비 상태와 최근 거래별 확인 결과. 계정·셀러 식별정보는 가림"><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/gifs/seller-approved-bank-readonly-query.gif" alt="승인 완료 화면에서 정산 정보 보기를 열어 기존 계좌 반영 상태를 확인하고 셀러 정보로 돌아가는 과정. 계정·계좌·예금주·셀러 식별정보는 가림"><figcaption></figcaption></figure>
