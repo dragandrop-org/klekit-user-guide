@@ -114,6 +114,8 @@
 
 배송지를 고치려고 결제 화면에 다시 들어가거나 교재를 재구매하지 않습니다. 전체 주소·전화번호가 필요한 경우 학원이 안내한 비공개 본인 확인 경로에서 최소한으로 전달하고 공개 질문/댓글에는 남기지 않습니다. 반품·교환은 [교재 반품·교환 안내](../cancellations/request-return-or-exchange.md)에서 이어 확인합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-shipping-troubleshooting-address.png" alt="발송 완료인 기존 가상 배송의 수령 정보·관련 주문 조회 화면. 수정 버튼은 없으며 개인정보·송장·주문번호는 가림"><figcaption></figcaption></figure>
+
 ## 해결되지 않으면 학원에 문의하기 <a href="#section-8" id="section-8"></a>
 
 로그인할 수 있다면 [사이트 1:1 문의](../communication/site-inquiries.md), 불가능하면 학원이 별도로 안내한 연락처를 이용합니다. 실제 문의처·운영 시간은 아직 확인이 필요합니다.

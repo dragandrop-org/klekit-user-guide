@@ -94,6 +94,10 @@
 
 회수 주소·방법·비용과 교재 상태 확인은 [교재 반품·교환 신청하기](request-return-or-exchange.md), 원 주문 배송과 배송지는 [교재 배송과 배송지 확인하기](../orders/textbook-shipping-and-address.md)를 참고합니다. 학생용 배송/수령 확정 버튼이 있다고 가정하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-request-status-exchange-reshipment.png" alt="기존 가상 교환 신청의 승인·회수·검수·재발송 단계와 결제 변경 없음 표시. 주문·신청번호는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-exchange-reshipment-status-detail.png" alt="교환 재발송일과 배송 조회 위치를 표시한 읽기 전용 처리 현황. 송장·연락처는 가림"><figcaption></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/screenshots/learner-request-status-return-inspection-and-refund.png" alt="기존 반품 주문에 표시된 검수 완료 단계와 처리 금액. 실제 결제수단의 환불 내역을 보여주는 화면은 아님"><figcaption></figcaption></figure>
 
 ## 5. 금액과 실제 환불·이용 결과 대조하기 <a href="#step-5" id="step-5"></a>

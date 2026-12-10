@@ -58,6 +58,12 @@
 
 학원에서 이용 가능한 경로를 확인받았고 해당 화면이 제공되는 경우에만 다음 설명을 참고합니다. 주문 상세의 **취소 신청 → 구성품 취소 신청** 창에서 대상·신청 수량·사유를 확인합니다. **조건 확인**은 가능 여부와 예상액 조회이며, **신청하기**는 실제 제출입니다. 최신 신청 가능 여부와 예상액을 확인합니다. 금액 미확정과 실제 0원을 구분하고, 조건이 바뀌었는지도 확인합니다. 기존 신청 결과가 불명확하면 새 제출을 반복하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-cancellation-component-and-quantity.png" alt="교재 한 개·수량 1의 취소 사유 입력창. 신청 전 예시"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-cancellation-preview-and-changes.png" alt="예상 취소액 23,000원 조회와 최종 취소 신청 버튼의 구분. 실제 신청·환불 전"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/gifs/learner-cancellation-preview-navigation.gif" alt="취소 입력창과 예상액 조회 화면을 비교한 예시. 최종 신청은 하지 않음"><figcaption></figcaption></figure>
+
 | 확인할 결과 | 의미·확인할 것 |
 | --- | --- |
 | 신청 가능·자동 처리 경로 | 이후 접수와 실제 처리 결과를 확인해야 합니다. 예상액 조회나 자동 경로 표시 자체가 환불 완료는 아닙니다 |

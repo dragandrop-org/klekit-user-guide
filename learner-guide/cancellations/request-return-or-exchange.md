@@ -57,6 +57,10 @@
 
 교재가 발송됐는지 확인할 수 없거나, 처음 교재를 받은 날짜·시각이 누락됐거나 미래 시각으로 입력됐다면 먼저 사실을 확인합니다. 수령일을 다르게 쓰거나 단순 변심을 하자 사유로 바꿔 제한을 우회하지 않습니다. 배송 근거는 [교재 배송과 배송지 확인하기](../orders/textbook-shipping-and-address.md)를 참고합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-return-exchange-receipt-and-request.png" alt="반품 유형·교재·수량과 상품 수령일·사유 입력 위치. 제출 전 예시"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-exchange-request-input-detail.png" alt="동일 교재 교환의 수령일·사유 입력 위치와 회수·재발송 및 별도 배송비 안내"><figcaption></figcaption></figure>
+
 ## 3. 최신 조건·예상 환불액과 비용 확인하기 <a href="#step-3" id="step-3"></a>
 
 예상 결과는 같은 교재·수량·사유에 대한 시스템의 최신 판정으로 확인합니다. 실제 신청 화면의 선택·조회·제출 절차는 아직 확인이 필요합니다. 진행 방법이 불명확하면 임의로 제출하지 말고 아래 항목을 학원에 확인합니다. **예상액 조회는 신청 접수·회수 예약·환불 실행이 아닙니다.**
@@ -75,6 +79,8 @@
 현재 상품가·화면 단가×수량·주문 총액이나 무료배송 여부만으로 이번 반품·교환 비용을 계산하지 않습니다. 비용 안내가 서로 다르면 같은 주문·신청을 기준으로 학원에 확인합니다.
 
 **에스크로**는 결제한 돈을 결제업체 등이 보관했다가 상품을 받은 뒤 판매자에게 지급하는 방식입니다. 실제로 에스크로로 결제한 주문은 **구매확정 전에 결제 금액의 일부를 취소할 때 별도 제한**이 있습니다. 반품이 막힌다고 전체 주문 취소로 우회하지 않습니다. 동일 교재 교환은 금액 취소와 다른 경로지만 수량·발송·수령 등 자체 조건은 확인해야 합니다. 에스크로 결제인지 모르겠다면 같은 주문을 기준으로 학원에 확인합니다.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-return-exchange-amount-and-fees.png" alt="가상 수령일을 입력한 미접수 반품 조건 조회 예시. 기간 제한·예상액 미확정과 검수 후 반품비 확정 안내"><figcaption></figcaption></figure>
 
 ## 4. 회수·검수 안내 확인하기 <a href="#step-4" id="step-4"></a>
 
@@ -106,6 +112,8 @@
 원 결제 취소·자동 재구매·차액 결제·자동 재고 증감이 함께 처리된다고 가정하지 않습니다. 원 송장만 보이거나 교환 수령 후 상태가 늦게 반영돼도 새 신청·재배송을 반복하지 않습니다.
 
 반품 완료 안내와 실제 환불이 다르면 같은 신청·확정 금액·확인 시각을 알려 문의합니다. 증빙은 [영수증과 거래명세서 확인하기](../orders/receipt-and-invoice.md)를 참고합니다.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-return-exchange-processing-results.png" alt="기존 가상 교환 신청의 읽기 전용 교환 완료 표시. 연락처·송장은 가림"><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/gifs/learner-return-exchange-status-navigation.gif" alt="기존 교환 주문에서 읽기 전용 신청 현황의 대상·수량과 검수·재발송 준비 단계를 확인하고 돌아오는 과정"><figcaption></figcaption></figure>
 
