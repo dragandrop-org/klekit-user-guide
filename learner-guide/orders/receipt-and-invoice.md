@@ -64,6 +64,8 @@
 
 <figure><img src="../.gitbook/assets/screenshots/learner-invoice-overview-mobile.png" alt="모바일 크기 브라우저의 거래명세서 상단. 구매자·주문번호는 가렸으며 공급자 기록은 -로 표시됨" width="390"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/screenshots/learner-iphone-invoice-overview.png" alt="아이폰 Safari에서 본 예시 거래명세서. 구매자명·주문번호·주소는 가렸고 공급자 정보는 비어 있음" width="390"><figcaption></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/screenshots/learner-invoice-items-totals-mobile.png" alt="모바일 크기 브라우저의 거래명세서 하단. 품목 표는 가로로 이동하며 확인하고 원거래 결제 금액은 별도로 읽는 화면" width="375"><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/gifs/learner-invoice-navigation.gif" alt="기존 0원 예시 주문에서 거래명세서의 품목·금액을 보고 주문 상세로 돌아오는 과정. 구매자와 주문번호는 가림"><figcaption></figcaption></figure>
@@ -92,6 +94,8 @@
 5. 원하는 출력/저장을 마칩니다. 필요 없다면 인쇄 창을 취소해 닫습니다.
 
 브라우저·운영체제·모바일 환경마다 인쇄 창과 PDF 저장 항목이 다릅니다. 모바일에서 저장 항목이 없거나 문서가 잘리면 PC에서 다시 확인하거나 학원에 문의합니다. 모든 환경에 같은 버튼이나 고정 파일명·자동 저장 위치가 제공되는 것은 아닙니다.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-iphone-safari-invoice-print-preview.png" alt="아이폰 Safari 메뉴에서 연 거래명세서 인쇄 미리보기. 구매자명·주문번호·페이지 주소는 가림" width="390"><figcaption>Safari 메뉴에서 연 인쇄 미리보기 예시</figcaption></figure>
 
 ## 6. 실제 파일을 확인하고 주문 상세로 돌아가기 <a href="#step-6" id="step-6"></a>
 
