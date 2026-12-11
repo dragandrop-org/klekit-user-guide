@@ -66,6 +66,12 @@
 
 <figure><img src="../.gitbook/assets/screenshots/learner-player-mobile-layout.png" alt="360px 모바일 너비에서 영상이 정지된 강의실과 하단 커리큘럼·Q&A·노트 탭 배치" width="360"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/screenshots/learner-video-narrow-layout-example.jpg" alt="브라우저를 모바일 너비로 줄여 본 예시 강의실의 영상과 펼쳐진 커리큘럼 화면" width="390"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-iphone-safari-classroom.png" alt="아이폰 Safari에서 본 예시 강의실의 영상과 커리큘럼 화면" width="390"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-iphone-landscape-video.png" alt="아이폰에서 가로로 표시된 예시 영상. 재생 조작 버튼은 숨겨진 상태"><figcaption></figcaption></figure>
+
 ## 4. 목차를 열고 영상 화면으로 돌아오기 <a href="#step-4" id="step-4"></a>
 
 1. PC **커리큘럼** 또는 모바일 **목차**를 엽니다.
