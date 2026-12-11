@@ -44,6 +44,8 @@
 
 <figure><img src="../.gitbook/assets/screenshots/learner-digital-resource-detail.png" alt="다운로드 전 예시 PDF 상세의 파일명·지급일·최초 다운로드 기록 없음"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/screenshots/learner-iphone-digital-resource-detail.png" alt="아이폰 Safari에서 본 예시 자료 상세와 다운로드 버튼. 주소는 가림" width="390"><figcaption></figcaption></figure>
+
 ## 3. 받음과 이용불가 구분하기 <a href="#step-3" id="step-3"></a>
 
 | 보이는 상태 | 의미와 다음 행동 |
@@ -99,6 +101,10 @@
 4. 학원 사이트로 돌아옵니다. 다른 브라우저로 임시 주소를 복사해 제한을 우회하지 않습니다.
 
 iPhone·Android·앱 내 브라우저는 메뉴와 저장 위치가 다를 수 있습니다. PDF·문서·압축파일에 따라 여는 방법도 다릅니다. 파일을 열려고 임의로 프로그램을 설치하거나 확장자를 바꾸거나 보안 설정을 끄지 마세요. 방법을 모르겠으면 파일명·기기·오류 문구를 학원에 알려 확인합니다.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-iphone-digital-resource-preview.png" alt="아이폰 Safari에서 열린 예시 PDF 미리보기. 주소는 가림" width="390"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-iphone-digital-resource-files.png" alt="아이폰 파일 앱의 촬영용 예시 파일. 개인 기기 안내는 가림" width="390"><figcaption></figcaption></figure>
 
 ## 6. 제공 파일과 사용 범위 확인하기 <a href="#step-6" id="step-6"></a>
 
