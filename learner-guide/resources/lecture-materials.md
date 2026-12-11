@@ -80,6 +80,10 @@
 
 아이폰·안드로이드 기기나 앱 내 브라우저에서는 메뉴와 저장 폴더가 다를 수 있습니다. 결과가 불명확하면 현재 브라우저·기기와 표시 문구를 기록해 문의합니다. 다른 브라우저로 자료 다운로드 주소를 복사하거나 파일을 전달받아 권한 제한을 우회하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-iphone-lecture-material-curriculum.png" alt="아이폰 강의실 커리큘럼에서 예시 PDF 자료 버튼이 보이는 화면. 주소는 가림" width="390"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-iphone-lecture-material-preview.png" alt="아이폰 Safari에서 열린 예시 강의 첨부 PDF 미리보기. 주소는 가림" width="390"><figcaption></figcaption></figure>
+
 ## 6. 파일 내용과 사용 범위 확인하기 <a href="#step-6" id="step-6"></a>
 
 파일을 열어 **해당 수업의 자료인지, 내용이 맞는지, 열 때 오류가 없는지** 확인합니다. 저장된 파일을 열 수 없거나 빈 파일/예상과 다른 내용이면 반복 다운로드로 확인하지 말고 학원에 문의합니다. 필요한 프로그램이나 파일 형식 안내는 학원의 확인된 정보를 따릅니다.
