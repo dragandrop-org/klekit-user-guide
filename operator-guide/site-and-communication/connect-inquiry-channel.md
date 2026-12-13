@@ -109,6 +109,8 @@
 
 <figure><img src="../.gitbook/assets/screenshots/kakao-channel-site-button-test.png" alt="수강생 사이트 오른쪽 아래에 표시된 카카오톡 상담 버튼. 계정 정보는 가림"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/gifs/inquiry-channel-save-and-site-check.gif" alt="카카오톡 채널 URL 입력, 연결 후 저장 안내, 수강생 사이트 상담 버튼을 차례로 보여주는 화면. 계정 정보와 채널 식별자는 가림"><figcaption></figcaption></figure>
+
 메시지 송수신까지 점검해야 한다면 상담 담당자와 먼저 협의하세요.
 
 ## 6. 채널 전환하거나 잠시 숨기기 <a href="#step-6" id="step-6"></a>
