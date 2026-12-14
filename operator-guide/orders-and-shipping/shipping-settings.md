@@ -129,6 +129,8 @@
 
 설정 조회에 실패했다면 설정이 없는 것으로 판단하지 말고 담당자에게 문의합니다.
 
+<figure><img src="../.gitbook/assets/gifs/shipping-settings-save-and-recheck.gif" alt="배송 설정 상단과 반품·교환 배송비 영역을 살펴보고 다시 여는 과정. 택배사·주소·금액 변경이나 저장은 하지 않았으며 계정 정보는 가림"><figcaption></figcaption></figure>
+
 ## 6. 기존 주문과 설정 변경 구분하기 <a href="#step-6" id="step-6"></a>
 
 설정 변경은 신규 주문에 적용할 기준을 바꾸는 작업입니다. 이미 생성된 주문의 배송비·저장된 정책·확정 환불/검수 비용을 소급 변경하지 않습니다.

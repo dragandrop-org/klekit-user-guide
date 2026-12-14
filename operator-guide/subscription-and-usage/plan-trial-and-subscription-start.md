@@ -88,6 +88,12 @@
 3. **사용량 및 팩**에서 현재 유효 한도·사용량을 함께 읽습니다. 체험 한도는 사용량 초기화나 20시간 추가 구매와 다릅니다.
 4. 체험 정보 조회 오류가 있으면 **다시 조회**로 확인합니다. 체험 표시가 없다는 사실만으로 체험 미사용·신청 실패를 단정하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/plan-trial-end-time-base-and-limits.png" alt="Pro 체험 중 표시와 정확한 종료 시각, Basic 기준 플랜을 확인하는 TEST 예시. 계정 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/plan-trial-end-time-detail.png" alt="체험 종료 날짜·시각과 기준 플랜·관리자 수 유지 안내 확대"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/plan-trial-effective-limits.png" alt="체험 중 Basic 기준의 관리자 1명·저장공간 50GB·시청시간 50시간과 현재 사용량을 확인하는 TEST 예시. 계정 정보는 가림"><figcaption></figcaption></figure>
+
 ### 체험이 끝나면 <a href="#section-7" id="section-7"></a>
 
 체험 혜택이 끝나고 **기준 플랜을 계속 이용**하는 정책입니다. 체험 플랜이 자동 결제되는 것은 아닙니다. 다만 **원래 유료 플랜을 이용 중이었다면 기준 플랜의 정기결제는 유지**되므로 모든 결제가 멈춘다고 생각하지 않습니다.
@@ -165,6 +171,8 @@
 문의에는 대상 사이트, 확인한 시각, 현재/선택 플랜, 화면 문구와 처리 중 여부를 적습니다. 비밀번호·인증번호·카드 전체 번호·카드 등록용 주소나 인증 키는 보내지 않습니다.
 
 <figure><img src="../.gitbook/assets/screenshots/plan-permission-eligibility-and-result-errors.png" alt="신청 전 변경 견적에 표시된 Growth 무료체험 가능 안내와 체험 버튼 예시. 오류나 신청 완료 화면은 아니며 계정·카드 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/expired-legacy-plan-and-trial-query-error.png" alt="기존 Legacy Trial 구독의 체험 정보 조회 오류. 정상 체험 종료·기준 플랜 복귀 결과를 보여 주는 화면은 아님"><figcaption></figcaption></figure>
 
 ## 완료 후 확인 <a href="#completion-checklist" id="completion-checklist"></a>
 

@@ -75,6 +75,12 @@
 
 카드가 등록됐더라도 유료 플랜 전환·기존 실패 청구의 재결제까지 완료된 것은 아닙니다. 유료 변경 견적이 다시 열리면 [플랜·무료체험과 구독 시작하기](plan-trial-and-subscription-start.md)/[플랜 변경·구독 종료 예약하기](plan-change-and-subscription-end-schedule.md)의 최신 조건 확인으로 이어가며 최종 변경은 별도 승인 범위입니다.
 
+<figure><img src="../.gitbook/assets/screenshots/billing-registration-result-and-return.png" alt="실제 카드 인증을 실행하지 않은 카드 등록 실패 안내 화면 예시. 계정 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/billing-registration-failure-detail.png" alt="카드 등록 실패 안내와 플랜 관리로 이동 버튼 확대. 실제 인증 결과의 증거가 아닌 화면 예시"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/plan-trial-end-time-base-and-limits.png" alt="플랜 관리로 돌아와 확인할 현재 구독·결제수단 영역의 TEST 예시. 실제 카드 등록은 실행하지 않음"><figcaption></figcaption></figure>
+
 ## 4. 등록된 다른 카드로 변경 준비하기 <a href="#step-4" id="step-4"></a>
 
 1. **결제수단**에서 변경하려는 카드사·마스킹 번호를 확인합니다.

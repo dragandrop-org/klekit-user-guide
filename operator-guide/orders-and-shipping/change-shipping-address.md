@@ -86,6 +86,10 @@
 5. 배송 상태·택배사·송장은 주소 정정으로 임의 변경되지 않았는지 확인합니다.
 6. 운영자는 확인된 변경 이력에서 변경 전후 정보를 비교해 누가 언제 무엇을 바꿨는지 확인합니다. 구매자 화면에서도 같은 관리자 이력을 볼 수 있다고 안내하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/shipment-address-saved-detail.png" alt="가상 배송 상세의 수령인 배송지와 배송 요청사항. 이름·연락처·주소는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/gifs/shipment-address-save-and-recheck.gif" alt="가상 배송을 검색해 수령인 배송지를 조회하고 다시 확인하는 과정. 주문번호·구매자·수령 정보는 가림. 주소 저장은 실행하지 않음"><figcaption></figcaption></figure>
+
 최신 상세가 이전 주소라면 다른 배송 건을 보고 있는지, 저장 결과·권한·동시 변경을 확인합니다.
 
 ## 5. 충돌·변경 제한·발송 이후 요청 처리하기 <a href="#step-5" id="step-5"></a>

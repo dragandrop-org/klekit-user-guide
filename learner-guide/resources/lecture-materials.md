@@ -94,6 +94,12 @@
 
 ## 자료를 받지 못했을 때 <a href="#section-8" id="section-8"></a>
 
+<figure><img src="../.gitbook/assets/screenshots/learner-lecture-material-errors.png" alt="학습 자료와 커리큘럼의 자료 목록을 불러오지 못한 화면"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-lecture-material-error-detail.png" alt="학습 자료를 불러오지 못했습니다 안내와 다시 시도 버튼 확대"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/lecture-material-button-absent-example.png" alt="수업 제목 옆에 자료 버튼이 표시되지 않은 커리큘럼"><figcaption></figcaption></figure>
+
 | 상황 | 확인할 것·다음 행동 |
 | --- | --- |
 | 다른 수업 자료가 열렸어요 | 자료를 누른 행의 수업 제목과 열린 내용을 대조합니다. 현재 재생 수업의 자료라고 가정하지 않습니다 |

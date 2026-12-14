@@ -44,6 +44,8 @@
 
 <figure><img src="../.gitbook/assets/screenshots/learner-digital-resource-detail.png" alt="다운로드 전 예시 PDF 상세의 파일명·지급일·최초 다운로드 기록 없음"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/screenshots/learner-digital-resource-narrow-layout-example.jpg" alt="브라우저를 모바일 너비로 줄여 본 자료 상세의 파일명·지급일·최초 다운로드 기록과 다운로드 버튼. 파일 저장 결과는 아님" width="375"><figcaption></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/screenshots/learner-iphone-digital-resource-detail.png" alt="아이폰 Safari에서 본 예시 자료 상세와 다운로드 버튼. 주소는 가림" width="390"><figcaption></figcaption></figure>
 
 ## 3. 받음과 이용불가 구분하기 <a href="#step-3" id="step-3"></a>
@@ -92,6 +94,8 @@
 2. 자동 다운로드됐다면 브라우저 다운로드 내역에서 완료/실패 상태를 확인합니다. 미리보기라면 실제 제공되는 저장/다운로드 기능으로 저장합니다.
 3. 다운로드 폴더 또는 선택한 저장 위치에서 파일을 찾고 엽니다. 내용이 학원 안내와 맞는지 확인합니다.
 4. 기존 학원 사이트 탭으로 돌아옵니다. 탭을 닫거나 뒤로 가도 발급 기록은 취소되지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-digital-resource-desktop-save.png" alt="디지털 자료에서 실제 내려받은 예시 PDF 첫 페이지" width="560"><figcaption></figcaption></figure>
 
 ### 모바일에서 확인 <a href="#mobile-check" id="mobile-check"></a>
 

@@ -126,6 +126,8 @@
 
 결과를 전달할 때는 사이트 식별 정보·시도 시각·선택한 업무·보이는 오류와 최신 상태만 정리합니다. 비밀번호·토큰·삭제 요청 원문은 전달하지 않습니다. 실제 상태를 변경하고 결과를 확인하는 작업은 별도 승인을 받고 안전한 환경을 준비한 뒤 진행합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/site-status-delete-errors-and-review.png" alt="구독 만료 안내와 운영 설정을 불러오지 못했습니다 오류·다시 시도 버튼. 실제 운영 상태나 삭제 결과는 확인할 수 없는 화면"><figcaption></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/gifs/site-status-dialog-and-cancel.gif" alt="운영 중지를 선택해 확인 창을 읽고 취소한 뒤 운영 중 선택을 복원·재조회하는 과정. 실제 운영 상태는 변경하지 않았으며 계정 정보는 가림"><figcaption></figcaption></figure>
 
 ## 확인할 것 <a href="#checklist" id="checklist"></a>

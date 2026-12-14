@@ -121,6 +121,10 @@
 | 회수 | 남은 권리·종료일·상태와 실제 이용, 구매 권리 보존 | 무조건 회수됨으로 표시, 즉시 모든 접근 종료, 주문 취소·환불 |
 | 결과 불명확/실패 | 대상·시도 시각·입력 일수·현재 상태와 오류 안내 | 오류가 났으므로 미처리, 반복 실행해도 같은 결과만 발생 |
 
+<figure><img src="../.gitbook/assets/screenshots/enrollment-permission-errors-and-recheck.png" alt="수강권 지급 창에 0일을 입력하면 1일 이상 365일 이하 안내가 표시되고 지급 버튼이 비활성화된 모습. 계정·회원 정보는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/gifs/enrollment-day-input-validation-before-submit.gif" alt="지급 일수 0일·366일의 입력 오류와 30일 입력 시 버튼 활성화 비교. 수강권 지급 전이며 회원 정보는 가림"><figcaption></figcaption></figure>
+
 수강 내역 표는 강좌별 요약입니다. 이 표만으로 개별 구매/지급/연장 권리의 모든 내역을 확인할 수는 없습니다. 회수 범위나 남은 권리가 불명확하면 담당자에게 확인하고 추가 변경을 중단합니다.
 
 사이트를 삭제하려면 [사이트 중지·삭제하기](site-stop-and-delete.md)의 별도 조건을 확인합니다. 이 표의 수강완료·회수됨 표시나 성공 안내만으로 사이트를 삭제할 수 있다고 판단하지 마세요. 삭제 조건을 맞추려고 수강권을 회수하지 않습니다.

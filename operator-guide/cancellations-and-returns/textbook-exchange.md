@@ -104,6 +104,10 @@
 
 새 재배송은 원 배송과 별도 기록입니다. 원 배송의 교재·상태·송장과 교환 신청의 새 송장·조회 연결을 각각 확인합니다. 새 재배송 식별자를 일반 배송 상세의 식별자로 사용하거나 원 배송을 다시 출고 처리하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/textbook-exchange-replacement-and-sync-private.png" alt="가상 교환 신청의 재배송 진행·배송 중 표시와 저장된 재발송 정보. 계정·처리자·송장은 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/textbook-exchange-replacement-and-sync-focus.png" alt="재배송 진행 상태·저장된 택배사·교환 배송 조회 위치 확대 화면. 송장은 가림"><figcaption></figcaption></figure>
+
 <figure><img src="../.gitbook/assets/gifs/textbook-exchange-existing-record-recheck.gif" alt="같은 가상 교환 신청의 재배송 진행 상태와 처리 기록을 조회하는 화면. 계정·처리자·송장은 가림"><figcaption>가상 교환 신청의 재배송 상태와 처리 기록</figcaption></figure>
 
 재배송 기록의 동기화가 대기이면 같은 신청의 최신 결과를 확인합니다. 재배송 정보가 반영됐음을 확인했더라도 아직 재배송 중인 단계입니다. 교재 수령이나 전체 교환이 완료됐다는 뜻은 아닙니다. 실제 택배 인계·이동·수령 사실은 외부 근거로 별도 대조합니다.
@@ -122,6 +126,8 @@
 | 수령 기록·동기화 대기 | 수령 기록과 후속 적용/제한 해제 확인 대기. 수령 단계만 보고 전체 완료로 안내하지 않음 |
 | 전체 교환 완료 | 재배송한 교재의 수령 기록이 관련 처리 상태에 반영됐는지, 해당 교환 신청으로 적용된 제한이 해제됐는지 등 후속 결과까지 확인한 상태입니다. 어떤 제한이 적용됐는지 확인할 수 없다면 담당자에게 대상과 해제 여부를 확인하세요. 결제대행사(PG)의 환불 완료를 뜻하지 않습니다. |
 | 거절 | 등록 전 거절 사유·이력과 해당 신청 제한 해제를 확인. 재배송·환불 성공이 아님 |
+
+<figure><img src="../.gitbook/assets/screenshots/textbook-exchange-delivery-and-completion.png" alt="별도 가상 교환 예시의 교환 완료·수령 기록과 후속 동기화 완료 안내. 실제 택배 수령 증명은 아님"><figcaption></figcaption></figure>
 
 **교환의 예상 취소액 0은 0원 환불 거래가 아닙니다.** 교환 완료 후에도 원 결제 잔액은 유지하며 확정 취소액은 없습니다. 교환 완료 수량을 환불·취소 완료 수량이나 최초 배송비 환불 누계에 더하지 않습니다. 주문 상품을 취소 완료로 바꾸지 않습니다.
 

@@ -30,6 +30,8 @@ PC의 **커리큘럼**, 모바일의 **목차**가 영상을 가리면 **패널 
 
 제한 안내가 있으면 아래 기기/네트워크 비교를 반복하지 않습니다. [수강 기간과 학습 현황](../learning/access-period-and-progress.md)·[취소·반품·교환 처리 상태](../cancellations/request-status.md)를 참고해 학원에 확인합니다. 날짜나 오류 문구만으로 제한 원인·자동 해제 시각을 확정하지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-video-troubleshooting-access-limits.png" alt="수강 등록이 확인되지 않습니다 안내와 내 학습으로 돌아가는 버튼"><figcaption></figcaption></figure>
+
 ## 2. 로딩과 재생 오류 문구 확인하기 <a href="#step-2" id="step-2"></a>
 
 | 현재 보이는 화면·문구 | 확인할 것 | 다음 행동 |

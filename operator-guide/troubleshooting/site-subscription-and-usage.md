@@ -44,6 +44,8 @@
 
 <figure><img src="../.gitbook/assets/screenshots/operator-list-search-and-actions-pc-01.png" alt="운영자 목록에서 현재 역할을 확인하는 위치와 소유자 표시 예시"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/screenshots/existing-expired-test-access-notice.png" alt="기존 사이트의 구독 만료·기능 제한 안내와 계속하기 버튼. 구독 재개는 실행하지 않음"><figcaption></figcaption></figure>
+
 ## 2. 저장·게시·공개·메뉴·방문자 결과 나누기 <a href="#step-2" id="step-2"></a>
 
 최신 저장 상태와 노출 대상·기기를 비교합니다. 보이지 않는다는 이유로 공개 범위를 넓히거나 재게시하지 않습니다.

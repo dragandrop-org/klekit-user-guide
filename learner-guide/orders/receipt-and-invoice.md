@@ -85,6 +85,10 @@
 
 <figure><img src="../.gitbook/assets/screenshots/learner-invoice-cancel-and-missing-data.png" alt="거래명세서의 확인 필요 상태·원거래 금액 기록 없음·품목별 세금 근거 없음 안내"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/screenshots/learner-existing-cancelled-order-status-1920.png" alt="기존 100원 주문 상세의 취소완료 표시. 아래 거래명세서와 같은 주문이며 실제 환불 반영은 별도 확인"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-existing-cancelled-invoice-needs-review-1920.png" alt="같은 주문의 거래명세서에는 취소·반품 상태 확인 필요와 완료 금액 0원·잔여 100원이 표시된 확인 필요 사례"><figcaption></figcaption></figure>
+
 ## 5. 필요한 경우 브라우저에서 인쇄하거나 저장하기 <a href="#step-5" id="step-5"></a>
 
 1. 거래명세서 불러오기가 끝났고 필요한 내용이 맞는지 먼저 확인합니다. 불러오는 중이거나 정보가 불명확하면 출력하지 않습니다.
@@ -105,6 +109,10 @@
 4. **주문 상세로 돌아가기**를 눌러 원래 주문을 확인합니다.
 
 종이 출력도 실제 출력물의 내용·페이지를 확인합니다.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-iphone-invoice-pdf-page-1.png" alt="아이폰에서 연 거래명세서 PDF의 첫 페이지. 구매자명·주문번호·주문 주소는 가림" width="390"><figcaption>아이폰에서 거래명세서 PDF의 첫 페이지를 확인하는 예시</figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-iphone-invoice-pdf-page-2.png" alt="아이폰에서 연 거래명세서 PDF의 두 번째 페이지. 주문 주소는 가림" width="390"><figcaption>같은 PDF의 두 번째 페이지를 확인하는 예시</figcaption></figure>
 
 ## 문서를 열거나 저장할 수 없을 때 <a href="#section-8" id="section-8"></a>
 

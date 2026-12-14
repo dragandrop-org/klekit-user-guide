@@ -83,6 +83,8 @@
 
 공지 첨부파일은 해당 공지의 제공 안내를 따르고 저장된 파일을 열어 봅니다.
 
+<figure><img src="../.gitbook/assets/screenshots/lg10-lecture-pdf-preview-guide-1920.png" alt="인앱 브라우저에서 열린 수업 첨부 PDF 미리보기 예시로 기기의 파일 저장 완료와는 다름"><figcaption></figcaption></figure>
+
 ## 5. 교재가 도착하지 않을 때 <a href="#step-5" id="step-5"></a>
 
 **원 주문의 실물 교재 구성과 학원이 확인해 준 배송 정보를 대조합니다.** 현재 주문 화면에서 옵션·전체 교재명/수량이나 배송 내역이 모두 보이지 않을 수 있습니다. 화면에 없다는 이유만으로 미주문·미발송·주문 취소를 확정하지 않습니다. [주문·결제 내역](../orders/order-and-payment-history.md)과 학원 주문 안내를 함께 확인합니다.

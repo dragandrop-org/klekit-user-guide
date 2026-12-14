@@ -32,6 +32,8 @@
 
 HandBrake에서 **원본 열기**로 촬영 파일을 엽니다. 영상 길이와 원본 크기를 확인하고, 사전설정에서 **Fast 1080p30**을 선택합니다. 이 사전설정은 MP4·H.264·AAC를 사용하는 출발점입니다. [공식 사전설정 설명](https://handbrake.fr/docs/en/latest/technical/official-presets.html)
 
+<figure><img src="../.gitbook/assets/screenshots/handbrake-summary-mp4.png" alt="HandBrake 요약 탭에서 MP4 형식과 영상·오디오 설정을 확인하는 화면. 사용자 폴더 이름은 가림"><figcaption></figcaption></figure>
+
 ## 2. 영상과 오디오 설정 확인하기 <a href="#step-2" id="step-2"></a>
 
 | 항목 | 시작값·확인 방법 |
@@ -44,6 +46,12 @@ HandBrake에서 **원본 열기**로 촬영 파일을 엽니다. 영상 길이�
 | 오디오 | AAC 설정과 영상에 포함할 음성·소리 항목(오디오 트랙)을 확인합니다. 변환 후 말소리를 재생해 확인합니다. |
 
 **화면 잘림을 확인하세요.** Dimensions의 크기·자르기 설정에서 칠판 끝이나 자료의 가장자리가 잘리지 않는지 확인합니다. 세로 촬영 영상을 16:9로 억지로 늘리거나 잘라 맞추지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/handbrake-dimensions-cropping.png" alt="HandBrake Dimensions 탭에서 원본 비율과 크기·자르기 설정을 확인하는 화면. 사용자 폴더 이름은 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/handbrake-audio-track.png" alt="HandBrake 오디오 탭에서 원본 트랙과 AAC 코덱 설정을 확인하는 화면. 사용자 폴더 이름은 가림"><figcaption></figcaption></figure>
+
+이 예시 영상에는 시험 신호음만 있습니다. 수업 영상에서는 강사의 목소리가 담긴 오디오 트랙을 선택합니다.
 
 ![HandBrake에서 H.264 x264, 30fps, 고정 품질 RF 22를 확인하는 비디오 설정 화면](../.gitbook/assets/video-handbrake-1080p30.png)
 

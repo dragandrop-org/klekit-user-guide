@@ -76,6 +76,10 @@
 
 <figure><img src="../.gitbook/assets/screenshots/learner-checkout-method-and-agreements.png" alt="TEST 결제수단 선택 영역과 체크하지 않은 필수 동의·비활성 결제 버튼"><figcaption></figcaption></figure>
 
+<figure><img src="../.gitbook/assets/screenshots/learner-payment-waiting-deposit.png" alt="기존 가상 주문의 입금을 기다리고 있습니다 안내. 주문번호는 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-payment-confirmation-and-result.png" alt="다른 가상 주문의 결제 결과 확인 필요·구성품 정보 확인 불가 안내와 주문 정보 다시 조회 버튼. 주문번호는 가림"><figcaption></figcaption></figure>
+
 ## 4. 무료 상품 또는 최종 0원 주문 신청하기 <a href="#step-4" id="step-4"></a>
 
 1. 주문서로 이동하기 **전에** 장바구니의 상품·옵션·쿠폰과 표시 금액을 확인합니다. 배송비나 유료 옵션이 있으면 무료 표시 상품도 결제가 필요할 수 있습니다. 구성이나 비용이 불명확하면 주문서로 이동하기 전에 학원에 문의합니다.

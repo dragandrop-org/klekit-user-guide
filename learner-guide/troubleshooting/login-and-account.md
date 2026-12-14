@@ -38,6 +38,8 @@
 
 인터넷 연결·요청 제한·서버 오류가 표시되면 문구와 발생 시각을 기록합니다. 제한 안내가 있을 때 로그인·인증 버튼을 계속 누르지 않습니다. 해결되지 않으면 아래 문의 기준에 따라 학원에 확인합니다. 오류별로 정확히 얼마나 기다리거나 몇 번 다시 시도해야 하는지는 아직 확인이 필요합니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-login-troubleshooting-errors.png" alt="로그인 화면의 세션 만료·다시 로그인 안내 예시. 이메일·비밀번호 입력 영역은 가림"><figcaption></figcaption></figure>
+
 ## 인증번호가 오지 않거나 확인되지 않을 때 <a href="#section-4" id="section-4"></a>
 
 아이디 찾기는 **등록한 휴대폰 인증**, 비밀번호 재설정은 **가입 이메일 인증**을 사용합니다. 입력한 연락처가 가입 당시 등록한 연락처와 같은지 먼저 확인합니다.
@@ -52,6 +54,8 @@
 
 화면 타이머가 남아 있어도 서버에서 만료 오류가 날 수 있으므로 표시된 안내를 따릅니다. 오류를 단순 오입력으로 단정하지 않습니다. 인증번호·인증 메일 링크는 학원 문의에도 보내지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-login-troubleshooting-verification.png" alt="인증을 발송하지 않은 아이디 찾기 화면에서 펼친 인증번호 미수신 도움말"><figcaption></figcaption></figure>
+
 ## 아이디 결과나 비밀번호 저장이 불명확할 때 <a href="#section-5" id="section-5"></a>
 
 | 결과 | 확인할 것 | 주의할 점 |
@@ -62,9 +66,15 @@
 | 결과 화면 새로고침/뒤로 가기 후 오류가 나요 | 결과를 이미 확인했는지, 현재 인증 만료/잘못된 접근 안내가 있는지 | 결과 주소는 공유·재사용하는 복구 링크가 아닙니다. 반복 조회하지 말고 필요한 경우 정상 찾기 화면의 안내를 따릅니다 |
 | 새 비밀번호를 저장할 수 없어요 | 화면 조건·확인 입력 일치·이전과 다른 값인지, 인증 후 저장 단계의 오류 | 비밀번호 값은 공유하지 않습니다. 인증 완료만으로 저장 성공이라고 보지 않습니다 |
 | 저장을 눌렀지만 완료인지 모르겠어요 | 완료 안내를 봤는지, 새 비밀번호로 본인 계정에 로그인할 수 있는지 | 곧바로 재설정을 반복하지 않습니다. 같은 사이트에서 로그인 결과를 확인하고 불명확하면 문의합니다 |
-| 소셜 로그인 전용 안내가 나와요 | 이전에 이용한 간편로그인 서비스(카카오·구글)와 실제 계정 | 아래 카카오·구글 로그인 안내를 확인합니다. 카카오·구글로 가입했어도 비밀번호가 있는 계정이 있습니다. |
+| 비밀번호 재설정 중 로그인 방식 안내가 나와요 | 이전에 이용한 로그인 방식과 화면 안내 | 연결된 카카오·구글 계정이 있다면 기존 계정으로 로그인해 보고, 해결되지 않으면 학원에 문의합니다. 안내만으로 계정 유형을 단정하지 않습니다. |
+
+<figure><img src="../.gitbook/assets/screenshots/learner-find-account-results.png" alt="가입일·구글 연결과 로그인 경로가 표시된 아이디 찾기 결과. 계정 이메일은 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-find-account-no-results.png" alt="등록 번호로 찾은 아이디가 없을 때 표시되는 결과 안내"><figcaption></figcaption></figure>
 
 비밀번호 변경 완료 뒤에는 로그인 결과와 본인 프로필을 별도로 확인합니다. 변경이 외부 카카오/구글 비밀번호를 바꾸거나 수강권을 자동 복구한다는 뜻은 아닙니다.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-reset-password-email-verification.png" alt="인증·비밀번호 입력 전 재설정 화면의 비밀번호 길이·문자 조건과 비활성 완료 버튼"><figcaption></figcaption></figure>
 
 ## 카카오·구글 로그인이 안 될 때 <a href="#section-6" id="section-6"></a>
 
@@ -78,6 +88,8 @@
 소셜 로그인 후에는 학원 사이트의 내 프로필에서 본인 계정인지 확인합니다. **간편로그인의 연동/미연동 표시는 현재 로그인 방식이나 외부 계정의 이메일을 알려주는 표시가 아닙니다.** 확인을 위해 스위치를 켜거나 연결을 해제하지 않습니다.
 
 보안 설정 해제·인증 우회·주소창의 인증 주소 복사/수정·반복 새로고침을 공통 해결책으로 사용하지 않습니다. 학원으로 돌아온 주소에는 인증정보가 포함될 수 있으므로 문의에 전체 주소를 붙이지 않습니다.
+
+<figure><img src="../.gitbook/assets/screenshots/learner-login-troubleshooting-social-return.png" alt="외부 로그인을 실행하지 않고 취소 유형으로 표시한 간편 로그인 취소 안내 예시"><figcaption></figcaption></figure>
 
 ## 로그인 후 계정을 확인할 수 없을 때 <a href="#section-7" id="section-7"></a>
 

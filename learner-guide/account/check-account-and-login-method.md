@@ -53,6 +53,10 @@
 
 학부모 계정에는 **자녀 이름**이 추가로 표시될 수 있습니다. 학원에서 확인하는 정보이며, **자녀 이름을 입력하거나 바꾸어도 학생 계정이 새로 만들어지거나 기존 학생 계정과 연결되지 않습니다. 구매 내역·수강권도 다른 계정으로 옮겨지지 않습니다.** 학생의 강좌를 가져오기 위해 자녀 이름을 바꾸지 않습니다.
 
+<figure><img src="../.gitbook/assets/screenshots/learner-profile-parent-child.png" alt="학부모 계정의 프로필 상단과 자녀 이름 항목. 이름·자녀 이름·이메일은 가림"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/screenshots/learner-profile-parent-child-detail.png" alt="학부모 프로필의 이름·자녀 이름·이메일 항목 확대. 개인정보는 가림"><figcaption></figcaption></figure>
+
 ## 3. 카카오·구글 연결 상태 읽기 <a href="#step-3" id="step-3"></a>
 
 1. 내 프로필의 **간편로그인 설정**으로 이동합니다.
