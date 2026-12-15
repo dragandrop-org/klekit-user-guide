@@ -168,4 +168,4 @@
 - [사이트에 1:1 문의하기](../communication/site-inquiries.md)
 - [가이드 홈](../README.md)
 
-[자료 다운로드나 교재 배송에 문제가 있어요](../troubleshooting/resources-and-shipping.md)에서 다운로드 주소 발급·실제 파일 저장/열기와 배송·주소 문제를 나눠 확인합니다. 학생이 배송 정보를 확인·변경할 수 있는 범위는 아직 확인이 필요합니다.
+[자료 다운로드나 교재 배송에 문제가 있어요](../troubleshooting/resources-and-shipping.md)에서 다운로드 주소 발급·실제 파일 저장/열기와 배송·주소 문제를 나눠 확인합니다. 배송 정보가 보이지 않거나 변경이 필요하면 학원에 문의합니다.

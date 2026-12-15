@@ -41,7 +41,7 @@
 | 학생 주문에 배송 영역이 없음 | 구매 당시 구성·조회 결과·과거 주문 기록을 대조 | 영역 없음만으로 교재가 없거나 배송이 불필요하다고 보지 않음 |
 | 강좌/자료만 구매했거나 교재가 취소됨 | 원 구매 구성·취소 반영과 남은 유효 품목 | 주문 전체가 반드시 하나의 교재 배송 대상이라고 판단하지 않음 |
 
-배송 업무 기준은 [구매 후 콘텐츠 지급 확인](../orders-and-shipping/content-fulfillment-check.md)과 [출고 준비·송장 등록](../orders-and-shipping/dispatch-and-tracking.md)을 참고합니다. 실제 서비스에서의 표시와 역할별 조회·처리 결과는 아직 확인이 필요합니다. 학생 주문에서 배송 정보를 찾을 수 없으면 담당자에게 문의합니다. 배송 정보가 안 보인다는 이유만으로 배송 기능이나 배송 대상이 없다고 단정하지 않습니다.
+배송 업무 기준은 [구매 후 콘텐츠 지급 확인](../orders-and-shipping/content-fulfillment-check.md)과 [출고 준비·송장 등록](../orders-and-shipping/dispatch-and-tracking.md)을 참고합니다. 학생 주문에서 배송 정보를 찾을 수 없으면 담당자에게 문의합니다. 배송 정보가 안 보인다는 이유만으로 배송 기능이나 배송 대상이 없다고 단정하지 않습니다.
 
 <figure><img src="../.gitbook/assets/screenshots/shipment-list-and-order-date.png" alt="배송 목록의 상태·검색·필터와 조건에 맞는 배송이 없다는 안내. 배송 조회 오류와는 다른 상태"><figcaption></figcaption></figure>
 
@@ -120,7 +120,7 @@
 
 클킷 배송지 변경은 출력한 송장·택배사 접수/전달 정보를 자동 수정하지 않습니다. 원 주문의 주소가 그대로 남아 있어도 배송지 변경이나 실제 배송이 실패했다고 단정하지 않습니다. **실제 출고에 사용할 배송 상세**와 외부 전달 결과를 따로 확인합니다. 발송 후 요청은 상태 보정·재주문으로 우회하지 않습니다. 출고 담당자와 상의하고 확인된 택배사 대응 절차를 따릅니다.
 
-배송지 정정 기준은 [배송지 변경 기준](../orders-and-shipping/change-shipping-address.md)을 참고합니다. 실제 저장 결과와 역할별 허용 범위는 아직 확인이 필요합니다. 입력·저장 방법이 확인되지 않았다면 임의로 진행하지 말고 담당자에게 확인합니다.
+배송지 정정 기준은 [배송지 변경 기준](../orders-and-shipping/change-shipping-address.md)을 참고합니다. 입력·저장 방법이나 역할별 허용 범위가 불분명하면 임의로 진행하지 말고 담당자에게 확인합니다.
 
 <figure><img src="../.gitbook/assets/screenshots/shipment-address-restrictions-and-history.png" alt="이미 발송된 배송에서 최초 발송 이후 배송지 변경이 제한된다는 안내"><figcaption></figcaption></figure>
 
