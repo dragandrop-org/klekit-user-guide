@@ -1,5 +1,9 @@
 # 클킷 사용자 가이드
 
+{% hint style="info" %}
+최신 이용 방법은 [강사·운영자 가이드](https://klekit.gitbook.io/operator-guide/)와 [수강생 가이드](https://klekit.gitbook.io/learner-guide/)에서 확인하세요. 아래 기존 안내와 주소도 계속 이용할 수 있습니다.
+{% endhint %}
+
 <figure><img src=".gitbook/assets/main-guide-banner.png" alt="클킷 사용자 가이드 배너"><figcaption></figcaption></figure>
 
 > 강사는 강의만 하세요.\

@@ -1,5 +1,9 @@
 # 정산 정보 설정 가이드
 
+{% hint style="info" %}
+최신 안내는 [정산 계좌 등록·변경하기](https://klekit.gitbook.io/operator-guide/sellers-and-settlements/settlement-bank-account)를 확인하세요.
+{% endhint %}
+
 > 판매 금액을 정산받기 위해 필요한 정보를 입력합니다.
 
 {% hint style="info" %}

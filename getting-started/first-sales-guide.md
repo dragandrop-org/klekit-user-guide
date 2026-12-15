@@ -1,5 +1,9 @@
 # 처음 판매까지 따라하기
 
+{% hint style="info" %}
+최신 안내는 [강사·운영자 가이드의 처음 시작하기](https://klekit.gitbook.io/operator-guide/#getting-started)를 확인하세요.
+{% endhint %}
+
 > 사이트 생성부터 첫 주문 확인까지, 처음 판매에 필요한 최소 흐름을 한 번에 따라갑니다.
 
 {% hint style="success" %}

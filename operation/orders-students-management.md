@@ -1,5 +1,9 @@
 # 주문과 수강생 관리 가이드
 
+{% hint style="info" %}
+최신 안내는 [주문·결제 상태](https://klekit.gitbook.io/operator-guide/orders-and-shipping/order-and-payment-status)와 [회원 정보·이용 내역](https://klekit.gitbook.io/operator-guide/members-and-operations/member-information-and-history)을 확인하세요.
+{% endhint %}
+
 수강생이 상품을 구매하면 주문 내역이 생성되고, 상품에 연결된 강좌의 수강권이 지급됩니다.
 
 <figure><img src="../.gitbook/assets/order-enrollment-flow.png" alt="주문과 수강권 처리 흐름"><figcaption></figcaption></figure>

@@ -1,5 +1,9 @@
 # 강좌와 상품 만들기
 
+{% hint style="info" %}
+최신 안내는 [강좌 등록·수정](https://klekit.gitbook.io/operator-guide/content-management/course-create-and-edit)과 [상품 만들고 콘텐츠 연결](https://klekit.gitbook.io/operator-guide/products-and-coupons/create-products-and-connect-content)을 확인하세요.
+{% endhint %}
+
 클킷에서 강좌와 상품은 서로 다른 개념입니다.
 
 강좌는 수강생이 실제로 듣는 콘텐츠이고, 상품은 수강생이 결제하는 판매 단위입니다.
