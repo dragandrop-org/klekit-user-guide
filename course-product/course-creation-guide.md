@@ -1,5 +1,9 @@
 # 강좌 생성 가이드
 
+{% hint style="info" %}
+최신 안내는 [강좌 등록·수정하기](https://klekit.gitbook.io/operator-guide/content-management/course-create-and-edit)를 확인하세요.
+{% endhint %}
+
 > 수강생이 실제로 학습할 강좌의 기본 정보를 입력합니다.
 
 {% hint style="info" %}

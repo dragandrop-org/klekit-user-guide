@@ -1,5 +1,9 @@
 # 결제·정산 준비하기
 
+{% hint style="info" %}
+최신 안내는 [판매 준비 체크리스트](https://klekit.gitbook.io/operator-guide/getting-started/sales-readiness-checklist)와 [판매자 등록·심사](https://klekit.gitbook.io/operator-guide/sellers-and-settlements/seller-registration-and-review)를 확인하세요.
+{% endhint %}
+
 클킷에서는 별도 PG 계약 없이 강의 판매를 시작할 수 있습니다.
 
 다만 실제 판매와 정산을 위해서는 정산 정보와 운영 정보를 정확히 입력해야 합니다.

@@ -1,5 +1,9 @@
 # 사이트 운영 상태 가이드
 
+{% hint style="info" %}
+최신 안내는 [사이트 중지·삭제하기](https://klekit.gitbook.io/operator-guide/members-and-operations/site-stop-and-delete)를 확인하세요. 실제 실행 전 문서의 확인·보류 조건을 따릅니다.
+{% endhint %}
+
 사이트 운영 상태는 수강생이 강의 사이트에 접근할 수 있는지, 상품을 구매할 수 있는지에 영향을 줍니다.
 
 <figure><img src="../.gitbook/assets/site-operation-status-flow.png" alt="사이트 운영 상태 흐름"><figcaption></figcaption></figure>

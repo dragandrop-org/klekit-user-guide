@@ -1,5 +1,9 @@
 # 커리큘럼·영상 업로드 가이드
 
+{% hint style="info" %}
+최신 안내는 [커리큘럼 구성](https://klekit.gitbook.io/operator-guide/content-management/curriculum)과 [강의 영상 업로드](https://klekit.gitbook.io/operator-guide/content-management/video-upload)를 확인하세요.
+{% endhint %}
+
 > 섹션과 강의를 만들고, 각 강의에 영상을 연결합니다.
 
 {% hint style="info" %}

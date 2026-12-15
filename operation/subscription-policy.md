@@ -1,5 +1,9 @@
 # 무료체험과 구독 만료 정책 가이드
 
+{% hint style="info" %}
+최신 안내는 [무료체험·구독 시작](https://klekit.gitbook.io/operator-guide/subscription-and-usage/plan-trial-and-subscription-start)과 [플랜 변경·종료 예약](https://klekit.gitbook.io/operator-guide/subscription-and-usage/plan-change-and-subscription-end-schedule)을 확인하세요.
+{% endhint %}
+
 클킷은 카드 등록 없이 14일 무료체험을 시작할 수 있습니다.
 
 무료체험 기간에는 사이트와 강좌 운영 구조를 먼저 확인하고, 판매 준비를 진행할 수 있습니다.

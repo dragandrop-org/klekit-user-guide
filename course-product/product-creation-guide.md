@@ -1,5 +1,9 @@
 # 수강 상품 생성 가이드
 
+{% hint style="info" %}
+최신 안내는 [상품 만들고 콘텐츠 연결하기](https://klekit.gitbook.io/operator-guide/products-and-coupons/create-products-and-connect-content)를 확인하세요.
+{% endhint %}
+
 > 강좌를 수강생이 결제할 수 있는 상품으로 만듭니다.
 
 {% hint style="success" %}
