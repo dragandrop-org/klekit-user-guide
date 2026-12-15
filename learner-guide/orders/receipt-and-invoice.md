@@ -99,6 +99,8 @@
 
 브라우저·운영체제·모바일 환경마다 인쇄 창과 PDF 저장 항목이 다릅니다. 모바일에서 저장 항목이 없거나 문서가 잘리면 PC에서 다시 확인하거나 학원에 문의합니다. 모든 환경에 같은 버튼이나 고정 파일명·자동 저장 위치가 제공되는 것은 아닙니다.
 
+아이폰 Safari에서 사이트의 버튼이 반응하지 않으면 Safari 메뉴의 **인쇄**를 열어 미리보기를 확인합니다. 미리보기의 **공유**에서 **파일에 저장**을 선택하면 종이로 인쇄하지 않고 PDF를 저장할 수 있습니다. 저장 후 파일 앱에서 문서를 열어 페이지와 내용을 다시 확인합니다. Safari 메뉴와 공유 항목의 위치는 iOS 버전에 따라 다를 수 있습니다.
+
 <figure><img src="../.gitbook/assets/screenshots/learner-iphone-safari-invoice-print-preview.png" alt="아이폰 Safari 메뉴에서 연 거래명세서 인쇄 미리보기. 구매자명·주문번호·페이지 주소는 가림" width="390"><figcaption>Safari 메뉴에서 연 인쇄 미리보기 예시</figcaption></figure>
 
 ## 6. 실제 파일을 확인하고 주문 상세로 돌아가기 <a href="#step-6" id="step-6"></a>
